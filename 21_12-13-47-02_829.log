@@ -1,0 +1,1066 @@
+SDK: 37
+PRODUCT_NAME: PLG110
+DEVICE_NAME: OP5E11L1
+BOARD_NAME: k6993v1_64
+SUPPORTED_ABIS: arm64-v8a
+MANUFACTURER: OPPO
+BRAND: OPPO
+MODEL: PLG110
+
+1797832024.385 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings put system peak_refresh_rate 1 out= err=
+1797832024.495 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings delete system user_refresh_rate out=Deleted 0 rows
+1797832024.495 10766  4911  4995 I ShizukuShell:  err=
+1797832024.605 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings delete system min_refresh_rate out=Deleted 0 rows
+1797832024.605 10766  4911  4995 I ShizukuShell:  err=
+1797832024.721 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings delete global oneplus_screen_refresh_rate out=Deleted 0 rows
+1797832024.721 10766  4911  4995 I ShizukuShell:  err=
+1797832024.833 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings put secure refresh_rate_mode 0 out= err=
+1797832025.642 10766  4911  4943 D VRI[TabActivity]: dispatchAppVisibility visible:true mUpcomingWindowFocus:false
+1797832025.652 10766  4911  4911 D VRI[TabActivity]: setWindowStopped stopped:false
+1797832025.653 10766  4911  4911 D ActivityThread: ComponentInfo{com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity} checkFinished=false 2
+1797832025.653 10766  4911  4911 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+1797832025.672 10766  4911  4911 D OplusScrollManager: hookActivity: ActivityInfo{e29c086 com.naprzod.smarthertz.views.TabActivity} mRTOptEnable false mStartScrollerSpringEnable false
+1797832025.673 10766  4911  4911 I DynamicFramerate [AnimationInfoManager]: onWindowVisibilityChanged: viewRoot-android.view.ViewRootImpl@fba20f6 visibility changes to 0, activityName = com.naprzod.smarthertz.views.TabActivity
+1797832025.674 10766  4911  4911 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=0, smallestScreenWidthDp=411, isAutolayoutSwdpModified=false, residentWS=false, scenario=0, bounds=Rect(0, 0 - 1080, 2354), isFirstDraw=false, relayoutAsync=true, flags=0, newFlags=1234187104, title=com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity
+1797832025.674 10766  4911  4911 D VRI[TabActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1080, 2354), mLastSurfaceSize:Point(1080, 2354), mWidth:1080, mHeight:2354, requestedWidth:1080, requestedHeight:2354, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2354] display=[0,0][1080,2354] parentFrame=[0,0][1080,2354]}, relayoutResult:3, relayoutAsync:true, mSyncSeqId:0
+1797832025.674 10766  4911  4911 W VRI[TabActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(1080, 2354), lastSurfaceSize:Point(1080, 2354), format:-1, blastBufferQueue:null
+1797832025.674 10766  4911  4911 D BufferQueueConsumer: [](id:132f00000001,api:0,p:-1,c:4911) connect: controlledByApp=false
+1797832025.674 10766  4911  4911 I Surface : Creating surface for consumer unnamed-4911-1 with slotExpansion=1 for 64 slots
+1797832025.675 10766  4911  4911 I Surface : Creating surface for consumer VRI[TabActivity]#1(BLAST Consumer)1 with slotExpansion=1 for 64 slots
+1797832025.675 10766  4911  4951 D Surface : setDisconnectFlag 0
+1797832025.675 10766  4911  4951 D SurfaceExtensionQD: createThreads: VRI[TabActivity]#1(BLAST Consumer)1
+1797832025.675 10766  4911  4951 D SurfaceExtensionQD: setBuffersFormat 1
+1797832025.675 10766  4911  4951 D SurfaceExtensionQD: setUsage 2816
+1797832025.676 10766  4911  4911 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=VRI-com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity#86991)/@0xcbf4b7a,currentBufferRatio=1.0,desiredRatio=1.0
+1797832025.681 10766  4911  4951 D BLASTBufferQueue: [VRI[TabActivity]#1](f:0,a:1) acquireNextBufferLocked size=1080x2354 mFrameNumber=1 applyTransaction=true mTimestamp=99843833491456(auto) mPendingTransactions.size=0 graphicBufferId=21092584390659 transform=0
+1797832025.681 10766  4911  4951 D VRI[TabActivity]: Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true syncBuffer=false
+1797832025.682 10766  4911  4911 D VRI[TabActivity]: draw finished. seqId=2
+1797832025.682 10766  4911  4911 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+1797832025.712 10766  4911  4911 D VRI[TabActivity]: onFocusEvent true
+1797832025.719 10766  4911  4911 D InsetsController: show(ime())
+1797832025.720 10766  4911  4911 D InsetsController: Setting requestedVisibleTypes to 511 (was 503)
+1797832025.725 10766  4911  4951 D BLASTBufferQueue: releaseBufferCallbackLocked 3 1
+1797832025.725 10766  4911  4951 D BufferQueueConsumer: [VRI[TabActivity]#1(BLAST Consumer)1](id:132f00000001,api:1,p:4911,c:4911) setMaxAcquiredBufferCount: 3
+1797832025.726 10766  4911  4951 E HWUI    : dequeueBuffer returned unrecognized buffer due to compatible with vulkan.
+1797832025.753 10766  4911  4911 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): ImeOnBackInvokedCallback@210232901 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@ce293b1
+1797832025.779 10766  4911  4911 W VRI[TabActivity]: handleResized abandoned!
+1797832025.791 10766  4911  5436 D OplusWindowManager: get WMS extension: android.os.BinderProxy@cdbb9ed
+1797832025.793 10766  4911  5436 E DynamicFramerate [DynamicFrameRateManagerImpl]: setFrameRateInternalForWindow: TIMING_DO_WINDOW_ANIMATION request is = FrameRateRequest: {  mUniqueID = 23003286, mVelocity = -1, mPreviousFrameRate = 0, mBindWithSC = true, mSc = Surface(name=Surface(name=e561d46 InputMethod#118)/@0x357a759 - animation-leash of insets_animation#86992)/@0x15f0096, mTransaction = android.view.SurfaceControl$Transaction@eb27f0f, Type = 20103 } , frameRate 120
+1797832025.794 10766  4911  4911 D VRI[TabActivity]: WindowInsets changed: ime:[0,0,0,888]
+1797832025.798 10766  4911  4911 D OplusCursorFeedback: getExtraCursorWidth
+1797832025.798 10766  4911  4911 D OplusCursorFeedback: getExtraLeftOffset
+1797832025.803 10766  4911  4911 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=false, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=com.mod.smarthertz
+1797832025.804 10766  4911  4911 I DynamicFramerate [FRTCConfigManager]: initFrameRateConfig: init with OplusDynamicFRTCConfig
+1797832025.804 10766  4911  4911 I DynamicFramerate [FRTCConfigManager]: 	configMapKeys: [120, 90]
+1797832025.804 10766  4911  4911 I DynamicFramerate [FRTCConfigManager]: 	levelsFor120hz: [120, 60]
+1797832025.804 10766  4911  4911 I DynamicFramerate [FRTCConfigManager]: 	thresholdsFor120hz: [300]
+1797832025.804 10766  4911  4911 I DynamicFramerate [FRTCConfigManager]: 	levelsFor90hz: [90, 45]
+1797832025.804 10766  4911  4911 I DynamicFramerate [FRTCConfigManager]: 	thresholdsFor90hz: [214]
+1797832025.804 10766  4911  4911 I DynamicFramerate [FRTCConfigManager]: FRTCConfigManager: FRTC_CAPABILITY = 0, package name = com.mod.smarthertz, WINDOW_ANIMATION_SPEED_RATE = 10, SCROLL_ANIMATION_SPEED_RATE = 20, PACKAGE_ENABLE = true
+1797832025.804 10766  4911  4911 I DynamicFramerate [DynamicFrameRateController]: init info: mPackageName = com.mod.smarthertz, mIsEnabled = true
+1797832025.869 10766  4911  5436 E DynamicFramerate [DynamicFrameRateManagerImpl]: setFrameRateInternalForWindow: TIMING_DO_WINDOW_ANIMATION request is = FrameRateRequest: {  mUniqueID = 23003286, mVelocity = -2, mPreviousFrameRate = 120, mBindWithSC = true, mSc = Surface(name=Surface(name=e561d46 InputMethod#118)/@0x357a759 - animation-leash of insets_animation#86992)/@0x15f0096, mTransaction = android.view.SurfaceControl$Transaction@eb27f0f, Type = 20103 } , frameRate 0
+1797832025.944 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings put system peak_refresh_rate 1 out= err=
+1797832026.054 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings delete system user_refresh_rate out=Deleted 0 rows
+1797832026.054 10766  4911  4995 I ShizukuShell:  err=
+1797832026.163 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings delete system min_refresh_rate out=Deleted 0 rows
+1797832026.163 10766  4911  4995 I ShizukuShell:  err=
+1797832026.277 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings delete global oneplus_screen_refresh_rate out=Deleted 0 rows
+1797832026.277 10766  4911  4995 I ShizukuShell:  err=
+1797832026.393 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings put secure refresh_rate_mode 0 out= err=
+1797832026.414 10766  4911  4911 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 0, mVsyncTime = 99844566, mIsMoving = true, mUpdated = true
+1797832026.458 10766  4911  4911 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 1, mVsyncTime = 99844610, mIsMoving = false, mUpdated = true
+1797832026.459 10766  4911  4911 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+1797832026.521 10766  4911  5068 I PowerHalMgrImpl: hdl:165345, pid:4911
+1797832026.521 10766  4911  4911 D OplusScrollerExtImpl: startScroll springActive=false startX=0 startY=0 dx=1080 dy=0 springDuration=0 duration=200
+1797832026.524 10766  4911  5068 I PowerHalMgrImpl: hdl:165346, pid:4911
+1797832026.544 10766  4911  5500 I .mod.smarthertz: _Desupression native alloc  gc_urgency: 39507expectation: 215787 native bytes: 162308492
+1797832026.545 10766  4911  4911 W RemoteInputConnectionImpl@1f49935: requestCursorUpdates on inactive InputConnection
+1797832026.556 10766  4911  4911 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@4c4c5d0
+1797832026.557 10766  4911  4951 E HWUI    : dequeueBuffer returned unrecognized buffer due to compatible with vulkan.
+1797832026.591 10766  4911  4911 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): ImeOnBackInvokedCallback@210232901 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@613ad3e
+1797832026.720 10766  4911  4940 D OplusScrollToTopManager: com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity,This com.android.internal.policy.DecorView{6789cff V.E...... R....... 0,0-1080,2354 alpha=1.0 viewInfo = }[TabActivity] change focus to true
+1797832027.059 10766  4911  4911 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 0, mVsyncTime = 99845210, mIsMoving = true, mUpdated = true
+1797832027.125 10766  4911  4911 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 1, mVsyncTime = 99845277, mIsMoving = false, mUpdated = true
+1797832027.126 10766  4911  4911 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+1797832027.160 10766  4911  4911 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+1797832027.160 10766  4911  4911 D OplusScrollManager: hookActivity: ActivityInfo{e1f5a4 com.naprzod.smarthertz.views.CategoryDetailActivity} mRTOptEnable false mStartScrollerSpringEnable false
+1797832027.163 10766  4911  4911 E OplusPredictiveBackController:  NoSuchMethodException
+1797832027.163 10766  4911  4911 E OplusPredictiveBackController:  NoSuchMethodException
+1797832027.163 10766  4911  4911 E OplusPredictiveBackController:  NoSuchMethodException
+1797832027.163 10766  4911  4911 D OplusPredictiveBackController: initPredictiveBackConfig for com.naprzod.smarthertz.views.CategoryDetailActivity@5aeb0ad initPredictiveBackConfig mShouldInterceptKeyEvent false
+1797832027.164 10766  4911  5068 I PowerHalMgrImpl: hdl:165349, pid:4911
+1797832027.167 10766  4911  4911 W BoostModuleDispatcher: Not found identify scenario.
+1797832027.169 10766  4911  4911 D skia    : SkJpegCodec::onGetPixels + (900, 600)
+1797832027.232 10766  4911  4911 W .mod.smarthertz: Unknown chunk type '200'.
+1797832027.232 10766  4911  4911 W .mod.smarthertz: Unknown chunk type '200'.
+1797832027.232 10766  4911  4911 W .mod.smarthertz: Unknown chunk type '200'.
+1797832027.304 10766  4911  4911 W .mod.smarthertz: Unknown chunk type '200'.
+1797832027.304 10766  4911  4911 W .mod.smarthertz: Unknown chunk type '200'.
+1797832027.373 10766  4911  4911 D ActivityThread: ComponentInfo{com.mod.smarthertz/com.naprzod.smarthertz.views.CategoryDetailActivity} checkFinished=false 2
+1797832027.373 10766  4911  4911 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+1797832027.390 10766  4911  4911 D WindowManager: Add to mViews: com.android.internal.policy.DecorView{368c9bf I.E...... R.....ID 0,0-0,0 alpha=1.0 viewInfo = }[CategoryDetailActivity],pkg= com.mod.smarthertz
+1797832027.395 10766  4911  4911 D ViewRootImplExtImpl: onDisplayChanged -1 for VRI android.view.ViewRootImpl@8ea42db
+1797832027.396 10766  4911  4911 D OplusScrollManager: hookActivity: ActivityInfo{e1f5a4 com.naprzod.smarthertz.views.CategoryDetailActivity} mRTOptEnable false mStartScrollerSpringEnable false
+1797832027.397 10766  4911  4911 D VRI[TabActivity]: onFocusEvent false
+1797832027.397 10766  4911  4911 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+1797832027.397 10766  4911  4911 E OplusBracketLog: [OplusViewMirrorManager] updateHostViewRootIfNeeded, not support android.view.ViewRootImpl@8ea42db
+1797832027.398 10766  4911  4911 D VRI[CategoryDetailActivity]: WindowInsets changed: 1080x2354 statusBars:[0,120,0,0] mandatorySystemGestures:[0,152,0,0]
+1797832027.398 10766  4911  4911 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@4031b7
+1797832027.406 10766  4911  4911 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=0, smallestScreenWidthDp=0, isAutolayoutSwdpModified=false, residentWS=false, scenario=0, bounds=Rect(0, 0 - 1080, 2354), isFirstDraw=true, relayoutAsync=false, flags=0, newFlags=-913309696, title=com.mod.smarthertz/com.naprzod.smarthertz.views.CategoryDetailActivity
+1797832027.422 10766  4911  4911 D VRI[CategoryDetailActivity]: relayoutWindow result, sizeChanged:true, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1080, 2354), mLastSurfaceSize:Point(0, 0), mWidth:-1, mHeight:-1, requestedWidth:1080, requestedHeight:2354, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2354] display=[0,0][1080,2354] parentFrame=[0,0][0,0]}, relayoutResult:3, relayoutAsync:false, mSyncSeqId:0
+1797832027.422 10766  4911  4911 W VRI[CategoryDetailActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(1080, 2354), lastSurfaceSize:Point(0, 0), format:-1, blastBufferQueue:null
+1797832027.422 10766  4911  4911 D BufferQueueConsumer: [](id:132f00000002,api:0,p:-1,c:4911) connect: controlledByApp=false
+1797832027.422 10766  4911  4911 I Surface : Creating surface for consumer unnamed-4911-2 with slotExpansion=1 for 64 slots
+1797832027.423 10766  4911  4911 I Surface : Creating surface for consumer VRI[CategoryDetailActivity]#2(BLAST Consumer)2 with slotExpansion=1 for 64 slots
+1797832027.423 10766  4911  4911 D VRI[CategoryDetailActivity]: WindowInsets changed: ime:[0,0,0,888]
+1797832027.424 10766  4911  4951 D Surface : setDisconnectFlag 0
+1797832027.424 10766  4911  4951 D SurfaceExtensionQD: createThreads: VRI[CategoryDetailActivity]#2(BLAST Consumer)2
+1797832027.424 10766  4911  4951 D SurfaceExtensionQD: setBuffersFormat 1
+1797832027.425 10766  4911  4951 D SurfaceExtensionQD: setUsage 2816
+1797832027.431 10766  4911  4911 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=VRI-com.mod.smarthertz/com.naprzod.smarthertz.views.CategoryDetailActivity#86998)/@0x48f9b4e,currentBufferRatio=1.0,desiredRatio=1.0
+1797832027.435 10766  4911  4911 I Quality : GetResourcesInfo:124932224,total
+1797832027.443 10766  4911  4951 D BLASTBufferQueue: [VRI[CategoryDetailActivity]#2](f:0,a:1) acquireNextBufferLocked size=1080x2354 mFrameNumber=1 applyTransaction=true mTimestamp=99845594675840(auto) mPendingTransactions.size=0 graphicBufferId=21092584390666 transform=0
+1797832027.443 10766  4911  4951 D VRI[CategoryDetailActivity]: Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true syncBuffer=false
+1797832027.443 10766  4911  4911 D VRI[CategoryDetailActivity]: draw finished. seqId=2
+1797832027.444 10766  4911  4911 I Quality : GetResourcesInfo:124932224,total
+1797832027.452 10766  4911  4911 W VRI[CategoryDetailActivity]: handleResized abandoned!
+1797832027.452 10766  4911  4911 W VRI[CategoryDetailActivity]: handleResized, msg:, frameChanged:false, configChanged:false, displayChanged:false, attachedFrameChanged:false, compatScaleChanged:false, pendingDragResizing=false
+1797832027.457 10766  4911  4951 D VRI[CategoryDetailActivity]: Received frameCommittedCallback lastAttemptedDrawFrameNum=3 didProduceBuffer=true syncBuffer=false
+1797832027.458 10766  4911  4951 D VRI[CategoryDetailActivity]: draw finished. seqId=3
+1797832027.464 10766  4911  4943 D BLASTBufferQueue: releaseBufferCallbackLocked 3 1
+1797832027.464 10766  4911  4943 D BufferQueueConsumer: [VRI[CategoryDetailActivity]#2(BLAST Consumer)2](id:132f00000002,api:1,p:4911,c:4911) setMaxAcquiredBufferCount: 3
+1797832027.487 10766  4911  4911 D VRI[CategoryDetailActivity]: onFocusEvent true
+1797832027.488 10766  4911  4911 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@4c4c5d0
+1797832027.488 10766  4911  4911 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): ImeOnBackInvokedCallback@210232901 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@613ad3e
+1797832027.490 10766  4911  4911 D InsetsController: hide(ime())
+1797832027.498 10766  4911  4911 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@4031b7
+1797832027.499 10766  4911  4911 W VRI[CategoryDetailActivity]: handleResized abandoned!
+1797832027.508 10766  4911  4911 D VRI[CategoryDetailActivity]: WindowInsets changed: ime:null
+1797832027.513 10766  4911  4911 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): ImeOnBackInvokedCallback@210232901 Callback=android.window.IOnBackInvokedCallback$Stub$Proxy@1045074
+1797832027.514 10766  4911  4911 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@4031b7
+1797832027.515 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings put system peak_refresh_rate 1 out= err=
+1797832027.533 10766  4911  4911 W VRI[CategoryDetailActivity]: handleResized abandoned!
+1797832027.630 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings delete system user_refresh_rate out=Deleted 0 rows
+1797832027.630 10766  4911  4995 I ShizukuShell:  err=
+1797832027.665 10766  4911  4924 D VRI[TabActivity]: dispatchAppVisibility visible:false mUpcomingWindowFocus:false
+1797832027.665 10766  4911  4911 D VRI[TabActivity]: visibilityChanged oldVisibility=true newVisibility=false
+1797832027.670 10766  4911  4911 I DynamicFramerate [AnimationInfoManager]: onWindowVisibilityChanged: viewRoot-android.view.ViewRootImpl@fba20f6 visibility changes to 8, activityName = com.naprzod.smarthertz.views.TabActivity
+1797832027.672 10766  4911  4911 D HWUI    : RenderProxy::destroy: this=0x6dcd4a0f00, mContext=0x6dcd5e0280
+1797832027.672 10766  4911  4951 D HWUI    : SkiaVulkanPipeline::setSurface: this=0x6efdcaa9c0, surface=NULL
+1797832027.673 10766  4911  4951 D SurfaceExtensionQD: disconnect
+1797832027.673 10766  4911  4951 D SurfaceExtensionQD: stopQuickDisplay
+1797832027.673 10766  4911  4951 D Surface : setDisconnectFlag 1
+1797832027.673 10766  4911  4911 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=0, smallestScreenWidthDp=411, isAutolayoutSwdpModified=false, residentWS=false, scenario=0, bounds=Rect(0, 0 - 1080, 2354), isFirstDraw=false, relayoutAsync=true, flags=0, newFlags=1234187104, title=com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity
+1797832027.674 10766  4911  4911 D VRI[TabActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(1080, 2354), mLastSurfaceSize:Point(1080, 2354), mWidth:1080, mHeight:2354, requestedWidth:1080, requestedHeight:2354, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:false, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2354] display=[0,0][1080,2354] parentFrame=[0,0][1080,2354]}, relayoutResult:0, relayoutAsync:true, mSyncSeqId:0
+1797832027.674 10766  4911  4911 D SurfaceExtensionQD: ~SurfaceExtensionQD
+1797832027.674 10766  4911  4911 D BLASTBufferQueue: [VRI[TabActivity]#1](f:0,a:1) destructor()
+1797832027.674 10766  4911  4911 D BufferQueueConsumer: [VRI[TabActivity]#1(BLAST Consumer)1](id:132f00000001,api:0,p:-1,c:4911) disconnect
+1797832027.674 10766  4911  4911 D SurfaceExtensionQD: ~SurfaceExtensionQD
+1797832027.675 10766  4911  4911 D VRI[TabActivity]: setWindowStopped stopped:true
+1797832027.679 10766  4911  4911 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=0, smallestScreenWidthDp=411, isAutolayoutSwdpModified=false, residentWS=false, scenario=0, bounds=Rect(0, 0 - 1080, 2354), isFirstDraw=false, relayoutAsync=true, flags=0, newFlags=1234187104, title=com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity
+1797832027.679 10766  4911  4911 D VRI[TabActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(1080, 2354), mLastSurfaceSize:Point(1080, 2354), mWidth:1080, mHeight:2354, requestedWidth:1080, requestedHeight:2354, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:false, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2354] display=[0,0][1080,2354] parentFrame=[0,0][1080,2354]}, relayoutResult:0, relayoutAsync:true, mSyncSeqId:0
+1797832027.743 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings delete system min_refresh_rate out=Deleted 0 rows
+1797832027.743 10766  4911  4995 I ShizukuShell:  err=
+1797832027.857 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings delete global oneplus_screen_refresh_rate out=Deleted 0 rows
+1797832027.857 10766  4911  4995 I ShizukuShell:  err=
+1797832027.968 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings put secure refresh_rate_mode 0 out= err=
+1797832027.998 10766  4911  4911 D WindowOnBackDispatcher: onBackInvoked callback: android.view.ViewRootImpl$$ExternalSyntheticLambda14@4031b7
+1797832027.998 10766  4911  4911 I DynamicFramerate [AnimationSpeedAware]: onDeliverInputEvent: key event
+1797832027.999 10766  4911  4911 I DynamicFramerate [AnimationSpeedAware]: onDeliverInputEvent: key event
+1797832028.006 10766  4911  4911 D Activity: dispatchKeyEvent to com.naprzod.smarthertz.views.CategoryDetailActivity@5aeb0ad will call onBackPressed
+1797832028.006 10766  4911  4911 D Activity: com.naprzod.smarthertz.views.CategoryDetailActivity@5aeb0adonBackPressed!
+1797832028.009 10766  4911  4911 D ActivityClient: activity finished by caller: android.app.Activity.finish:7776 android.app.Activity.finish:7793 com.naprzod.smarthertz.views.CategoryDetailActivity.finish:0 android.app.Activity.finishAfterTransition:7852 android.app.Activity$RequestFinishCallback$$ExternalSyntheticLambda0.run:0 android.os.Handler.handleCallback:1101 android.os.Handler.dispatchMessageImpl:141 android.os.Handler.dispatchMessage:131 android.os.Looper.loopOnce:380 android.os.Looper.loop:504
+1797832028.024 10766  4911  4939 D VRI[TabActivity]: dispatchAppVisibility visible:true mUpcomingWindowFocus:false
+1797832028.032 10766  4911  4911 D VRI[TabActivity]: setWindowStopped stopped:false
+1797832028.034 10766  4911  4911 D ActivityThread: ComponentInfo{com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity} checkFinished=false 2
+1797832028.034 10766  4911  4911 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+1797832028.078 10766  4911  4911 D OplusScrollManager: hookActivity: ActivityInfo{e29c086 com.naprzod.smarthertz.views.TabActivity} mRTOptEnable false mStartScrollerSpringEnable false
+1797832028.078 10766  4911  4911 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+1797832028.078 10766  4911  4911 D VRI[CategoryDetailActivity]: onFocusEvent false
+1797832028.079 10766  4911  4911 I DynamicFramerate [AnimationInfoManager]: onWindowVisibilityChanged: viewRoot-android.view.ViewRootImpl@fba20f6 visibility changes to 0, activityName = com.naprzod.smarthertz.views.TabActivity
+1797832028.080 10766  4911  4911 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=0, smallestScreenWidthDp=411, isAutolayoutSwdpModified=false, residentWS=false, scenario=0, bounds=Rect(0, 0 - 1080, 2354), isFirstDraw=false, relayoutAsync=true, flags=0, newFlags=1234187104, title=com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity
+1797832028.081 10766  4911  4911 D VRI[TabActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1080, 2354), mLastSurfaceSize:Point(1080, 2354), mWidth:1080, mHeight:2354, requestedWidth:1080, requestedHeight:2354, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2354] display=[0,0][1080,2354] parentFrame=[0,0][1080,2354]}, relayoutResult:3, relayoutAsync:true, mSyncSeqId:0
+1797832028.081 10766  4911  4911 W VRI[TabActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(1080, 2354), lastSurfaceSize:Point(1080, 2354), format:-1, blastBufferQueue:null
+1797832028.081 10766  4911  4911 D BufferQueueConsumer: [](id:132f00000003,api:0,p:-1,c:4911) connect: controlledByApp=false
+1797832028.081 10766  4911  4911 I Surface : Creating surface for consumer unnamed-4911-3 with slotExpansion=1 for 64 slots
+1797832028.081 10766  4911  4911 I Surface : Creating surface for consumer VRI[TabActivity]#3(BLAST Consumer)3 with slotExpansion=1 for 64 slots
+1797832028.082 10766  4911  4951 D Surface : setDisconnectFlag 0
+1797832028.082 10766  4911  4951 D SurfaceExtensionQD: createThreads: VRI[TabActivity]#3(BLAST Consumer)3
+1797832028.082 10766  4911  4951 D SurfaceExtensionQD: setBuffersFormat 1
+1797832028.082 10766  4911  4951 D SurfaceExtensionQD: setUsage 2816
+1797832028.083 10766  4911  4911 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=VRI-com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity#87008)/@0xcbf4b7a,currentBufferRatio=1.0,desiredRatio=1.0
+1797832028.088 10766  4911  4951 D BLASTBufferQueue: [VRI[TabActivity]#3](f:0,a:1) acquireNextBufferLocked size=1080x2354 mFrameNumber=1 applyTransaction=true mTimestamp=99846239672960(auto) mPendingTransactions.size=0 graphicBufferId=21092584390669 transform=0
+1797832028.088 10766  4911  4951 D VRI[TabActivity]: Received frameCommittedCallback lastAttemptedDrawFrameNum=1 didProduceBuffer=true syncBuffer=false
+1797832028.088 10766  4911  4911 D VRI[TabActivity]: draw finished. seqId=2
+1797832028.090 10766  4911  5620 I .mod.smarthertz: _Desupression native alloc gc_urgency: 74219 native bytes: 206252612
+1797832028.122 10766  4911  4939 D BLASTBufferQueue: releaseBufferCallbackLocked 3 1
+1797832028.122 10766  4911  4939 D BufferQueueConsumer: [VRI[TabActivity]#3(BLAST Consumer)3](id:132f00000003,api:1,p:4911,c:4911) setMaxAcquiredBufferCount: 3
+1797832028.126 10766  4911  4911 D VRI[TabActivity]: WindowInsets changed: ime:null
+1797832028.155 10766  4911  4911 D VRI[TabActivity]: onFocusEvent true
+1797832028.155 10766  4911  4911 D VRI[TabActivity]: onFocusEvent false
+1797832028.155 10766  4911  4911 D VRI[TabActivity]: onFocusEvent true
+1797832028.161 10766  4911  4911 D InsetsController: hide(ime())
+1797832028.161 10766  4911  4911 D InsetsController: Setting requestedVisibleTypes to 503 (was 511)
+1797832028.162 10766  4911  4951 E HWUI    : dequeueBuffer returned unrecognized buffer due to compatible with vulkan.
+1797832028.245 10766  4911  4939 D VRI[CategoryDetailActivity]: dispatchAppVisibility visible:false mUpcomingWindowFocus:false
+1797832028.245 10766  4911  4911 D VRI[CategoryDetailActivity]: visibilityChanged oldVisibility=true newVisibility=false
+1797832028.249 10766  4911  4911 I DynamicFramerate [AnimationInfoManager]: onWindowVisibilityChanged: viewRoot-android.view.ViewRootImpl@8ea42db visibility changes to 8, activityName = com.naprzod.smarthertz.views.CategoryDetailActivity
+1797832028.250 10766  4911  4911 D HWUI    : RenderProxy::destroy: this=0x6f6254ad00, mContext=0x6dbc8d9240
+1797832028.250 10766  4911  4951 D HWUI    : SkiaVulkanPipeline::setSurface: this=0x6e814d5640, surface=NULL
+1797832028.251 10766  4911  4951 D SurfaceExtensionQD: disconnect
+1797832028.251 10766  4911  4951 D SurfaceExtensionQD: stopQuickDisplay
+1797832028.251 10766  4911  4951 D Surface : setDisconnectFlag 1
+1797832028.252 10766  4911  4911 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=0, smallestScreenWidthDp=411, isAutolayoutSwdpModified=false, residentWS=false, scenario=0, bounds=Rect(0, 0 - 1080, 2354), isFirstDraw=false, relayoutAsync=true, flags=0, newFlags=1234187104, title=com.mod.smarthertz/com.naprzod.smarthertz.views.CategoryDetailActivity
+1797832028.252 10766  4911  4911 D VRI[CategoryDetailActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(1080, 2354), mLastSurfaceSize:Point(1080, 2354), mWidth:1080, mHeight:2354, requestedWidth:1080, requestedHeight:2354, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:false, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2354] display=[0,0][1080,2354] parentFrame=[0,0][1080,2354]}, relayoutResult:0, relayoutAsync:true, mSyncSeqId:0
+1797832028.255 10766  4911  4911 D SurfaceExtensionQD: ~SurfaceExtensionQD
+1797832028.255 10766  4911  4911 D BLASTBufferQueue: [VRI[CategoryDetailActivity]#2](f:0,a:1) destructor()
+1797832028.255 10766  4911  4911 D BufferQueueConsumer: [VRI[CategoryDetailActivity]#2(BLAST Consumer)2](id:132f00000002,api:0,p:-1,c:4911) disconnect
+1797832028.255 10766  4911  4911 D SurfaceExtensionQD: ~SurfaceExtensionQD
+1797832028.261 10766  4911  4911 D VRI[CategoryDetailActivity]: setWindowStopped stopped:true
+1797832028.262 10766  4911  4911 D OplusScrollToTopManager: com.mod.smarthertz/com.naprzod.smarthertz.views.CategoryDetailActivity,window dying
+1797832028.262 10766  4911  4911 D OplusScrollToTopManager: com.mod.smarthertz/com.naprzod.smarthertz.views.CategoryDetailActivity,unregisterSystemUIBroadcastReceiver
+1797832028.262 10766  4911  4911 D OplusScrollToTopManager: com.mod.smarthertz/com.naprzod.smarthertz.views.CategoryDetailActivity, unregisterSystemUIBroadcastReceiver failed java.lang.IllegalArgumentException: Receiver not registered: android.view.OplusScrollToTopManager$2@304ebd9
+1797832028.262 10766  4911  4911 I DynamicFramerate [InAppFrameRateManager]: removeViewRootInfo: ViewRootAnimationInfos have been removed, viewRoot-android.view.ViewRootImpl@8ea42db, activity-com.naprzod.smarthertz.views.CategoryDetailActivity
+1797832028.262 10766  4911  4911 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): null
+1797832028.263 10766  4911  4911 I DynamicFramerate [DynamicFrameRateController]: onLatencyGuardHostDetached: renderer=android.view.ThreadedRenderer@725c180, current=android.view.ThreadedRenderer@d9fcab8, focused(before)=true, unbind=false
+1797832028.264 10766  4911  4911 D HWUI    : RenderProxy::destroy: this=0x6f6254ad00, mContext=0x6dbc8d9240
+1797832028.264 10766  4911  4951 D HWUI    : SkiaVulkanPipeline::setSurface: this=0x6e814d5640, surface=NULL
+1797832028.264 10766  4911  4911 D ViewRootImpl: Skipping stats log for color mode
+1797832028.675 10766  4911  4911 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 0, mVsyncTime = 99846827, mIsMoving = true, mUpdated = true
+1797832028.710 10766  4911  4911 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 1, mVsyncTime = 99846862, mIsMoving = false, mUpdated = true
+1797832028.711 10766  4911  4911 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+1797832028.713 10766  4911  4911 E Dravion : Permissions layout is missing
+1797832028.785 10766  4911  5068 I PowerHalMgrImpl: hdl:165355, pid:4911
+1797832029.106 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings put system peak_refresh_rate 1 out= err=
+1797832029.163 10766  4911  4940 D OplusScrollToTopManager: com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity,This com.android.internal.policy.DecorView{6789cff V.E...... R....... 0,0-1080,2354 alpha=1.0 viewInfo = }[TabActivity] change focus to true
+1797832029.221 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings delete system user_refresh_rate out=Deleted 0 rows
+1797832029.221 10766  4911  4995 I ShizukuShell:  err=
+1797832029.330 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings delete system min_refresh_rate out=Deleted 0 rows
+1797832029.330 10766  4911  4995 I ShizukuShell:  err=
+1797832029.438 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings delete global oneplus_screen_refresh_rate out=Deleted 0 rows
+1797832029.438 10766  4911  4995 I ShizukuShell:  err=
+1797832029.550 10766  4911  4995 I ShizukuShell: shell rc=0 cmd=settings put secure refresh_rate_mode 0 out= err=
+1797832029.835 10766  4911  4911 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 0, mVsyncTime = 99847986, mIsMoving = true, mUpdated = true
+1797832029.887 10766  4911  4911 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 1, mVsyncTime = 99848039, mIsMoving = false, mUpdated = true
+1797832029.888 10766  4911  4911 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+1797832029.889 10766  4911  4911 E Dravion : Permissions layout is missing
+1797832029.941 10766  4911  5068 I PowerHalMgrImpl: hdl:165358, pid:4911
+1797832030.598 10766  4911  4911 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 0, mVsyncTime = 99848750, mIsMoving = true, mUpdated = true
+1797832030.629 10766  4911  5068 I PowerHalMgrImpl: hdl:165361, pid:4911
+1797832030.631 10766  4911  5068 I PowerHalMgrImpl: hdl:165362, pid:4911
+1797832030.669 10766  4911  4911 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 1, mVsyncTime = 99848821, mIsMoving = false, mUpdated = true
+1797832030.669 10766  4911  4911 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+1797832030.670 10766  4911  4911 I ScrollIdentify: on fling
+1797832030.675 10766  4911  5068 I PowerHalMgrImpl: hdl:165363, pid:4911
+1797832031.231 10766  4911  4911 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 0, mVsyncTime = 99849383, mIsMoving = true, mUpdated = true
+1797832031.282 10766  4911  4911 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 1, mVsyncTime = 99849433, mIsMoving = false, mUpdated = true
+1797832031.282 10766  4911  4911 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+1797832031.285 10766  4911  4911 E Dravion : Permissions layout is missing
+1797832031.339 10766  4911  5068 I PowerHalMgrImpl: hdl:165365, pid:4911
+1797832031.804 10766  4911  4911 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 0, mVsyncTime = 99849956, mIsMoving = true, mUpdated = true
+1797832031.850 10766  4911  4911 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 1, mVsyncTime = 99850001, mIsMoving = false, mUpdated = true
+1797832031.850 10766  4911  4911 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+1797832031.851 10766  4911  4911 W Dravion : setCurrentItem failed
+1797832031.851 10766  4911  4911 W Dravion : java.lang.reflect.InvocationTargetException
+1797832031.851 10766  4911  4911 W Dravion : 	at java.lang.reflect.Method.invoke(Native Method)
+1797832031.851 10766  4911  4911 W Dravion : 	at com.mod.smarthertz.ui.DravionMainUi.setPage(DravionMainUi.java:441)
+1797832031.851 10766  4911  4911 W Dravion : 	at com.mod.smarthertz.ui.DravionMainUi.showSettings(DravionMainUi.java:14)
+1797832031.851 10766  4911  4911 W Dravion : 	at com.mod.smarthertz.ui.DravionMainUi$11.onClick(DravionMainUi.java:264)
+1797832031.851 10766  4911  4911 W Dravion : 	at android.view.View.performClick(View.java:8386)
+1797832031.851 10766  4911  4911 W Dravion : 	at android.view.View.performClickInternal(View.java:8345)
+1797832031.851 10766  4911  4911 W Dravion : 	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+1797832031.851 10766  4911  4911 W Dravion : 	at android.view.View$PerformClick.run(View.java:33246)
+1797832031.851 10766  4911  4911 W Dravion : 	at android.os.Handler.handleCallback(Handler.java:1101)
+1797832031.851 10766  4911  4911 W Dravion : 	at android.os.Handler.dispatchMessageImpl(Handler.java:141)
+1797832031.851 10766  4911  4911 W Dravion : 	at android.os.Handler.dispatchMessage(Handler.java:131)
+1797832031.851 10766  4911  4911 W Dravion : 	at android.os.Looper.loopOnce(Looper.java:380)
+1797832031.851 10766  4911  4911 W Dravion : 	at android.os.Looper.loop(Looper.java:504)
+1797832031.851 10766  4911  4911 W Dravion : 	at android.app.ActivityThread.main(ActivityThread.java:10510)
+1797832031.851 10766  4911  4911 W Dravion : 	at java.lang.reflect.Method.invoke(Native Method)
+1797832031.851 10766  4911  4911 W Dravion : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:595)
+1797832031.851 10766  4911  4911 W Dravion : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1081)
+1797832031.851 10766  4911  4911 W Dravion : Caused by: java.lang.IllegalArgumentException: Cannot setMaxLifecycle for Fragment not attached to FragmentManager FragmentManager{5aa587c in a{c65a505}}}
+1797832031.851 10766  4911  4911 W Dravion : 	at w0.a.f(:2)
+1797832031.851 10766  4911  4911 W Dravion : 	at w0.v.i(:4)
+1797832031.851 10766  4911  4911 W Dravion : 	at androidx.viewpager.widget.ViewPager.r(:2)
+1797832031.851 10766  4911  4911 W Dravion : 	at androidx.viewpager.widget.ViewPager.w(:103)
+1797832031.851 10766  4911  4911 W Dravion : 	at androidx.viewpager.widget.ViewPager.setCurrentItem(:1)
+1797832031.851 10766  4911  4911 W Dravion : 	... 17 more
+1797832031.865 10766  4911  4911 D AndroidRuntime: Shutting down VM
+1797832031.865 10766  4911  4911 E AndroidRuntime: FATAL EXCEPTION: main
+1797832031.865 10766  4911  4911 E AndroidRuntime: Process: com.mod.smarthertz, PID: 4911
+1797832031.865 10766  4911  4911 E AndroidRuntime: java.lang.IllegalArgumentException: Cannot setMaxLifecycle for Fragment not attached to FragmentManager FragmentManager{5aa587c in a{c65a505}}}
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at w0.a.f(:2)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at w0.v.i(:4)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at androidx.viewpager.widget.ViewPager.r(:2)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at androidx.viewpager.widget.ViewPager.onMeasure(:1)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.View.measure(View.java:29818)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.ViewGroup.measureChildWithMargins(ViewGroup.java:7346)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at androidx.coordinatorlayout.widget.CoordinatorLayout.onMeasure(:20)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.View.measure(View.java:29818)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.ViewGroup.measureChildWithMargins(ViewGroup.java:7346)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.widget.FrameLayout.onMeasure(FrameLayout.java:194)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at androidx.appcompat.widget.ContentFrameLayout.onMeasure(:154)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.View.measure(View.java:29818)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.ViewGroup.measureChildWithMargins(ViewGroup.java:7346)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.widget.LinearLayout.measureChildBeforeLayout(LinearLayout.java:1608)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.widget.LinearLayout.measureVertical(LinearLayout.java:878)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.widget.LinearLayout.onMeasure(LinearLayout.java:721)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.View.measure(View.java:29818)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.ViewGroup.measureChildWithMargins(ViewGroup.java:7346)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.widget.FrameLayout.onMeasure(FrameLayout.java:194)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.View.measure(View.java:29818)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.ViewGroup.measureChildWithMargins(ViewGroup.java:7346)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.widget.LinearLayout.measureChildBeforeLayout(LinearLayout.java:1608)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.widget.LinearLayout.measureVertical(LinearLayout.java:878)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.widget.LinearLayout.onMeasure(LinearLayout.java:721)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.View.measure(View.java:29818)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.ViewGroup.measureChildWithMargins(ViewGroup.java:7346)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.widget.FrameLayout.onMeasure(FrameLayout.java:194)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at com.android.internal.policy.DecorView.onMeasure(DecorView.java:821)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.View.measure(View.java:29818)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.ViewRootImpl.performMeasure(ViewRootImpl.java:6283)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.ViewRootImpl.measureHierarchy(ViewRootImpl.java:4237)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.ViewRootImpl.performTraversals(ViewRootImpl.java:4734)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.ViewRootImpl.doTraversal(ViewRootImpl.java:3859)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.ViewRootImpl$TraversalCallback.onVsync(ViewRootImpl.java:13082)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1997)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.Choreographer.doCallbacks(Choreographer.java:1493)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.Choreographer.doFrame(Choreographer.java:1363)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1973)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:1101)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.os.Handler.dispatchMessageImpl(Handler.java:141)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:131)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:380)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:504)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:10510)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:595)
+1797832031.865 10766  4911  4911 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1081)
+1797832031.891 10766  4911  4911 I Process : Quit itself,  Pid:4911  StackTrace:com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException:197 java.lang.ThreadGroup.uncaughtException:1129 java.lang.ThreadGroup.uncaughtException:1120 com.android.internal.os.RuntimeInitExtImpl.uncaughtExceptionExt:75 com.android.internal.os.RuntimeInit$LoggingHandler.uncaughtException:134 java.lang.Thread.dispatchUncaughtException:3381 <bottom of call stack> <bottom of call stack> <bottom of call stack> <bottom of call stack>
+1797832031.891 10766  4911  4911 I Process : Sending signal. PID: 4911 SIG: 9
+1797832034.077 10766  5851  5851 I libc    : SetHeapTaggingLevel: tag level set to 0
+1797832034.082 10766  5851  5851 I Zygote  : Process 5851 created for com.mod.smarthertz
+1797832034.082 10766  5851  5851 I .mod.smarthertz: isSwordfishLaunchAppEnabled_ 1 isSwordfishInstallAppEnabled_ 1
+1797832034.082 10766  5851  5851 I .mod.smarthertz: Using generational CollectorTypeCMC GC.
+1797832034.087 10766  5851  5851 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+1797832034.091 10766  5851  5851 I OplusGcSupressionHelper: GC suppression supported (custom ART apex / domestic)
+1797832034.091 10766  5851  5851 I OneTrace: Mark active for pid=5851? true
+1797832034.091 10766  5851  5851 D cutils-dev: otrace_set_tracing_enabled? true tag:0
+1797832034.091 10766  5851  5851 D cutils-dev: properties changed in otrace_seq_number_changed!
+1797832034.105 10766  5851  5867 D OplusActivityManager: get AMS extension: android.os.BinderProxy@6464f9b
+1797832034.108 10766  5851  5851 D CompactWindowAppManager: initCompactApplicationInfo CompactMode: , NormalMode:
+1797832034.109 10766  5851  5851 D OplusScrollToTopManager: setIsInWhiteList false
+1797832034.110 10766  5851  5851 D OplusViewDebugManager: OplusViewDebugManager Constructor android.view.debug.OplusViewDebugManager@8abfb11 [mHasViewDebugProperty true] [mHasMsgDebugProperty false] [DEBUG false] [EXTRAINFOENABLE false] [LIGHT_OS false]
+1797832034.110 10766  5851  5851 E DynamicFramerate [AnimationConfigManager]: initAnimationConfig: disable collector because all items are not enabled, processName = com.mod.smarthertz
+1797832034.112 10766  5851  5851 W libc    : Access denied finding property "ro.odm.prev.product.name"
+1797832034.112 10766  5851  5851 W libc    : Access denied finding property "ro.vendor.oplus.gundam"
+1797832034.113 10766  5851  5851 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+1797832034.113 10766  5851  5851 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/org.apache.http.legacy.jar
+1797832034.118 10766  5851  5851 D nativeloader: Configuring clns-9 for other apk /data/app/~~TBp4ZPXQ-VJO1HA65pjJhQ==/com.mod.smarthertz-nLehoah9juC2Wumn7dX7cQ==/base.apk. target_sdk_version=22, uses_libraries=, library_path=/data/app/~~TBp4ZPXQ-VJO1HA65pjJhQ==/com.mod.smarthertz-nLehoah9juC2Wumn7dX7cQ==/lib/arm64:/system/fake-libs64:/data/app/~~TBp4ZPXQ-VJO1HA65pjJhQ==/com.mod.smarthertz-nLehoah9juC2Wumn7dX7cQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.mod.smarthertz
+1797832034.118 10766  5851  5851 D nativeloader: Extending system_exposed_libraries: libapuwareapusys_v2.mtk.so:libapuwarexrp_v2.mtk.so:libapuwareutils_v2.mtk.so:libapuwareaiste.mtk.so:libneuronusdk_adapter.mtk.so:libtflite_mtk.mtk.so:libmvpu_runtime.mtk.so:libmvpu_runtime_pub.mtk.so:libmvpu_engine_pub.mtk.so:libmvpu_pattern_pub.mtk.so:libmvpuop_mtk_cv.mtk.so:libmvpuop_mtk_nn.mtk.so:libmvpu_runtime_25.mtk.so:libmvpu_runtime_25_pub.mtk.so:libmvpu_engine_25_pub.mtk.so:libmvpu_pattern_25_pub.mtk.so:libmvpuop25_mtk_cv.mtk.so:libmvpuop25_mtk_nn.mtk.so:libmvpu_config.mtk.so:libmvpu_engine_30.mtk.so:libmvpu_pattern_30.mtk.so:libmvpu_cic_ci_compiler_30.mtk.so:libmvpu_runtime_30.mtk.so:libmvpu_clc_30_mvpu_debuginfo.mtk.so:libmvpu_clc_30_mvpu_elf.mtk.so:libmvpu_clc_30_mvpu_utility.mtk.so:libneuronservice_adapter.mtk.so:libneuron_sys_util.mtk.so:libmvpuop30_mtk_nn.mtk.so:libneuronusdk_adapter.9.mtk.so:libmvpu_cic_ci_compiler_31.mtk.so:libmvpu_engine_31.mtk.so:libmvpu_pattern_31.mtk.so:libmvpu_runtime_31.mtk.so:libmvpuop31_mtk_nn.mtk.so:libneuronusdk_adapter.10.mtk.so
+1797832034.123 10766  5851  5851 V GraphicsEnvironment: Currently set values for:
+1797832034.123 10766  5851  5851 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+1797832034.123 10766  5851  5851 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+1797832034.123 10766  5851  5851 V GraphicsEnvironment: com.mod.smarthertz is not listed in per-application setting
+1797832034.123 10766  5851  5851 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+1797832034.123 10766  5851  5851 V GraphicsEnvironment: App is not on the allowlist for updatable production driver.
+1797832034.124 10766  5851  5851 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:-1
+1797832034.125 10766  5851  5851 D SurfaceSyncGroup: preCreateSurfaceSyncGroupTimerThread
+1797832034.125 10766  5851  5851 D osense-omq-OplusMessageQueuePrioritize: init: success
+1797832034.127 10766  5851  5876 D osense-omq-OplusMessageQueuePrioritize: fromBundle: bundle=Bundle[mParcelledData.dataSize=232]
+1797832034.127 10766  5851  5851 D ShizukuProvider: Initialize Sui: false
+1797832034.127 10766  5851  5876 W osense-omq-OplusMessageQueuePrioritize: onRusConfigChanged: mUid=10766mPkgName=com.mod.smarthertz , mIsFeatureEnabled=true , isBaseAllowed=true , PrioritizeConfig{mFeatureEnabled=true, mSceneTypeList=[launch, scroll, danmu], mPreemptCountThreshold=2, mMessageTypeList=[0, 1]}
+1797832034.133 10766  5851  5867 D ShizukuProvider: binder received
+1797832034.133 10766  5851  5869 D ShizukuProvider: sendBinder is called when already a living binder
+1797832034.134 10766  5851  5851 D ActivityLaunchMetrics: com.naprzod.smarthertz.views.TabActivity onStart: no valid click (ignored)
+1797832034.135 10766  5851  5851 I HWUI    : SupportApps size 0
+1797832034.135 10766  5851  5867 I ShizukuApplication: attachApplication
+1797832034.136 10766  5851  5882 E .mod.smarthertz: [ALTAIR]: process='com.mod.smarthertz' => enabled=0
+1797832034.137 10766  5851  5851 D .mod.smarthertz: static T *android::ExtensionsLoader<android::SchedAssistExtFactory>::createInstance(const char *, const char *) [T = android::SchedAssistExtFactory](64bit) : createExtendedFactory @ libSchedAssistExtImpl.so
+1797832034.137 10766  5851  5851 D .mod.smarthertz: static void android::ExtensionsLoader<android::SchedAssistExtFactory>::loadLib(const char *) [T = android::SchedAssistExtFactory]: Opened libSchedAssistExtImpl.so
+1797832034.137 10766  5851  5851 E SchedAssist: open sharedFd failed with error=No such file or directory
+1797832034.137 10766  5851  5851 E SchedAssist: open sharedFd failed with error=No such file or directory
+1797832034.137 10766  5851  5851 E SchedAssist: open sharedFd failed with error=Permission denied
+1797832034.138 10766  5851  5851 E SchedAssist: open sharedFd failed with error=Permission denied
+1797832034.138 10766  5851  5851 E SchedAssist: open sharedFd failed with error=Permission denied
+1797832034.138 10766  5851  5882 D Surface : static T *android::ExtensionsLoader<android::GuiExtFactory>::createInstance(const char *, const char *) [T = android::GuiExtFactory](64bit) : createExtendedFactory @ libguiextimpl.so
+1797832034.138 10766  5851  5882 D Surface : static void android::ExtensionsLoader<android::GuiExtFactory>::loadLib(const char *) [T = android::GuiExtFactory]: Opened libguiextimpl.so
+1797832034.138 10766  5851  5882 D OplusGraphicsEvent: OplusGraphicsEventListener create now!
+1797832034.139 10766  5851  5882 D OplusGraphicsEvent: addEventListener success!
+1797832034.139 10766  5851  5882 D .mod.smarthertz: static T *android::ExtensionsLoader<android::SchedAssistExtFactory>::createInstance(const char *, const char *) [T = android::SchedAssistExtFactory](64bit) : createExtendedFactory @ libSchedAssistExtImpl.so
+1797832034.139 10766  5851  5882 D .mod.smarthertz: static void android::ExtensionsLoader<android::SchedAssistExtFactory>::loadLib(const char *) [T = android::SchedAssistExtFactory]: Opened libSchedAssistExtImpl.so
+1797832034.139 10766  5851  5882 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+1797832034.140 10766  5851  5882 D vulkan  : searching for layers in '/data/app/~~TBp4ZPXQ-VJO1HA65pjJhQ==/com.mod.smarthertz-nLehoah9juC2Wumn7dX7cQ==/lib/arm64'
+1797832034.141 10766  5851  5882 D vulkan  : searching for layers in '/data/app/~~TBp4ZPXQ-VJO1HA65pjJhQ==/com.mod.smarthertz-nLehoah9juC2Wumn7dX7cQ==/base.apk!/lib/arm64-v8a'
+1797832034.141 10766  5851  5882 D .mod.smarthertz: static T *android::ExtensionsLoader<android::EglExtFactory>::createInstance(const char *, const char *) [T = android::EglExtFactory](64bit) : createExtendedFactory @ libeglextimpl.so
+1797832034.141 10766  5851  5882 D .mod.smarthertz: static void android::ExtensionsLoader<android::EglExtFactory>::loadLib(const char *) [T = android::EglExtFactory]: Opened libeglextimpl.so
+1797832034.141 10766  5851  5851 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+1797832034.142 10766  5851  5882 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+1797832034.145 10766  5851  5882 I mali-WL : Loaded config from file: /my_product/vendor/etc/crc.cfg (2 packages)
+1797832034.145 10766  5851  5882 I mali-WL : GPU config initialized successfully for package: com.mod.smarthertz
+1797832034.145 10766  5851  5882 D MMUD    : mtk_memory_debug_init com.mod.smarthertz 0x6f089ea000
+1797832034.146 10766  5851  5882 D MMUD    : get_leak_baseline 3246391296
+1797832034.150 10766  5851  5851 D OplusScrollManager: hookActivity: ActivityInfo{e29c086 com.naprzod.smarthertz.views.TabActivity} mRTOptEnable false mStartScrollerSpringEnable false
+1797832034.151 10766  5851  5851 D DesktopExperienceFlags: Toggle override initialized to: false
+1797832034.161 10766  5851  5851 I HWUI    : UniResMgr enable=0 pid=5851
+1797832034.162 10766  5851  5851 D OplusPredictiveBackController: initPredictiveBackConfig for com.naprzod.smarthertz.views.TabActivity@9c6f3f8 initPredictiveBackConfig mShouldInterceptKeyEvent false
+1797832034.164 10766  5851  5851 I oplus.android.OplusFrameworkFactoryImpl: Unknow feature:IOplusTextViewRTLUtilForUG
+1797832034.166 10766  5851  5851 E OplusCustomizeRestrictionManager: sInstance is null, start a new sInstance
+1797832034.168 10766  5851  5851 I HWUI    : Using FreeType backend (prop=Auto)
+1797832034.175 10766  5851  5851 D ScrollOptimizationHelper: can't find the config file for optimizaiton
+1797832034.175 10766  5851  5851 D ScrollOptimizationHelper: will not debug for debug is false
+1797832034.178 10766  5851  5851 D nativeloader: Load libpowerhalwrap_jni.so using system ns (caller=/system_ext/framework/mediatek-framework.jar): ok
+1797832034.178 10766  5851  5851 I PowerHalWrapper: PowerHalWrapper.getInstance
+1797832034.178 10766  5851  5851 I PowerHalWrapper: PowerHalWrapper.getInstance
+1797832034.178 10766  5851  5851 W BoostModuleDispatcher: Not found identify scenario.
+1797832034.183 10766  5851  5851 D OplusInputMethodUtil: init sDebug to false, init sDebugIme to false, init sAlwaysOn to false
+1797832034.183 10766  5851  5851 D OplusInputMethodUtil: updateDebugToClass InputMethodManager.DEBUG = false
+1797832034.183 10766  5851  5851 D OplusInputMethodUtil: updateDebugToClass ImeFocusController.DEBUG = false
+1797832034.183 10766  5851  5851 D OplusInputMethodUtil: updateDebugToClass InsetsController.DEBUG = false
+1797832034.183 10766  5851  5851 D OplusInputMethodUtil: updateDebugToClass ImeBackCallbackProxy.DEBUG = false
+1797832034.183 10766  5851  5851 D OplusInputMethodUtil: updateDebugToClass BaseInputConnection.DEBUG = false
+1797832034.183 10766  5851  5851 D OplusInputMethodUtil: updateDebugToClass EditableInputConnection.DEBUG = false
+1797832034.183 10766  5851  5851 D OplusInputMethodUtil: updateDebugToClass RemoteInputConnectionImpl.DEBUG = false
+1797832034.187 10766  5851  5851 W BoostModuleDispatcher: Not found identify scenario.
+1797832034.191 10766  5851  5851 I DISPLAY_HELPER: Detected modes: [60, 90, 120]
+1797832034.200 10766  5851  5851 D ActivityThread: ComponentInfo{com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity} checkFinished=false 2
+1797832034.200 10766  5851  5851 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+1797832034.215 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.android.contacts, activityName=null, resourceId=2131232052 ]
+1797832034.219 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.android.mms, activityName=null, resourceId=2131232346 ]
+1797832034.226 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.android.settings, activityName=null, resourceId=2131234200 ]
+1797832034.231 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.android.vending, activityName=null, resourceId=2131820549 ]
+1797832034.233 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.coloros.gallery3d, activityName=null, resourceId=2131231714 ]
+1797832034.237 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.heytap.browser, activityName=null, resourceId=2131236645 ]
+1797832034.244 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=5ms, IconEvent [ packageName=com.oplus.camera, activityName=null, resourceId=2131623936 ]
+1797832034.246 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.oplus.games, activityName=null, resourceId=2131232225 ]
+1797832034.250 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=app.morphe.android.apps.photos, activityName=null, resourceId=2131820550 ]
+1797832034.253 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=app.morphe.android.youtube, activityName=null, resourceId=2131820570 ]
+1797832034.260 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=app.rvx.android.youtube, activityName=null, resourceId=2131820567 ]
+1797832034.265 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.adobe.lrmobile, activityName=null, resourceId=2131820550 ]
+1797832034.269 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.android.chrome, activityName=null, resourceId=2131297330 ]
+1797832034.274 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.appsisle.developerassistant, activityName=null, resourceId=2131689472 ]
+1797832034.277 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.aurora.store, activityName=null, resourceId=2131623936 ]
+1797832034.281 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.coloros.ocrscanner, activityName=null, resourceId=2131232008 ]
+1797832034.285 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.free.vpn.super.hotspot.open, activityName=null, resourceId=2131820545 ]
+1797832034.289 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.google.android.apps.docs, activityName=null, resourceId=2131231970 ]
+1797832034.293 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.google.android.apps.docs.editors.docs, activityName=null, resourceId=2131232565 ]
+1797832034.298 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.google.android.apps.docs.editors.sheets, activityName=null, resourceId=2131232599 ]
+1797832034.299 10766  5851  5851 W .mod.smarthertz: Unknown chunk type '200'.
+1797832034.299 10766  5851  5851 W .mod.smarthertz: Unknown chunk type '200'.
+1797832034.299 10766  5851  5851 W .mod.smarthertz: Unknown chunk type '200'.
+1797832034.303 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.google.android.apps.maps, activityName=null, resourceId=2131820567 ]
+1797832034.305 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.google.android.apps.walletnfcrel, activityName=null, resourceId=2131820551 ]
+1797832034.307 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.google.android.calculator, activityName=null, resourceId=2131820546 ]
+1797832034.312 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.google.android.calendar, activityName=null, resourceId=2131231127 ]
+1797832034.318 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=5ms, IconEvent [ packageName=com.google.android.deskclock, activityName=null, resourceId=2131820544 ]
+1797832034.322 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.google.android.gm, activityName=null, resourceId=2131820577 ]
+1797832034.323 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.mardous.booming, activityName=null, resourceId=2131755008 ]
+1797832034.324 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.mixplorer, activityName=null, resourceId=2131427342 ]
+1797832034.332 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=7ms, IconEvent [ packageName=com.oplus.consumerIRApp, activityName=null, resourceId=2131231889 ]
+1797832034.335 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.spotify.music, activityName=null, resourceId=2131689472 ]
+1797832034.338 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.truecaller, activityName=null, resourceId=2131755009 ]
+1797832034.340 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=ee.mtakso.client, activityName=null, resourceId=2131689472 ]
+1797832034.343 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=idm.internet.download.manageq, activityName=null, resourceId=2131755014 ]
+1797832034.347 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=idm.internet.download.manager, activityName=null, resourceId=2131755014 ]
+1797832034.351 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=idm.internet.download.manager.adm.lite, activityName=null, resourceId=2131623936 ]
+1797832034.352 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=io.github.muntashirakon.AppManager, activityName=null, resourceId=2131689474 ]
+1797832034.356 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=moe.rukamori.archivetune, activityName=null, resourceId=2131623936 ]
+1797832034.359 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=org.xbet.client1, activityName=null, resourceId=2131755013 ]
+1797832034.361 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=ru.maximoff.apktool, activityName=null, resourceId=2130903040 ]
+1797832034.362 10766  5851  5851 I incfs   : Initial API level of the device: 36
+1797832034.362 10766  5851  5851 W libc    : Access denied finding property "ro.incremental.enable"
+1797832034.362 10766  5851  5851 I incfs   : ro.incremental.enable: on
+1797832034.362 10766  5851  5851 I incfs   : IncFs_Features: v2
+1797832034.363 10766  5851  5851 I incfs-mounts: [incfs] Loaded incremental-fs mount info: 2 instances, 4 mount points
+1797832034.366 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=two.player.friends.multiplayer.together.player2, activityName=null, resourceId=2131623938 ]
+1797832034.368 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.android.documentsui, activityName=null, resourceId=2131820544 ]
+1797832034.370 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.android.stk, activityName=null, resourceId=2131231454 ]
+1797832034.371 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.coloros.digitalwellbeing, activityName=null, resourceId=2131231270 ]
+1797832034.372 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.heytap.market, activityName=null, resourceId=2131689476 ]
+1797832034.375 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.oplus.aimemory, activityName=null, resourceId=2131820549 ]
+1797832034.377 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=ai.perplexity.app.android, activityName=null, resourceId=2131689472 ]
+1797832034.378 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=ai.x.grok, activityName=null, resourceId=2131755008 ]
+1797832034.381 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=ai.x.grok.intune, activityName=null, resourceId=2131755008 ]
+1797832034.382 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=app.morphe.android.apps.youtube.music, activityName=null, resourceId=2131820586 ]
+1797832034.383 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=app.morphe.manager, activityName=null, resourceId=2131492881 ]
+1797832034.384 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=app.revanced.android.gms, activityName=null, resourceId=2131689474 ]
+1797832034.388 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=app.vger.voyager, activityName=null, resourceId=2131492872 ]
+1797832034.390 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=app.xangetsu, activityName=null, resourceId=2131492864 ]
+1797832034.391 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=bin.mt.plus, activityName=null, resourceId=2131755008 ]
+1797832034.392 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=ch.protonvpn.android, activityName=null, resourceId=2131755008 ]
+1797832034.395 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.alibaba.aliexpresshd, activityName=null, resourceId=2131689473 ]
+1797832034.397 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.allanime.animechicken, activityName=null, resourceId=2131689473 ]
+1797832034.398 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.alltrails.alltrails, activityName=null, resourceId=2131755008 ]
+1797832034.400 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.anthropic.claude, activityName=null, resourceId=2131820544 ]
+1797832034.403 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.arslan.customanimator, activityName=null, resourceId=2131427328 ]
+1797832034.407 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.cimb.cimbocto, activityName=null, resourceId=2131755010 ]
+1797832034.408 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.coloros.filemanager, activityName=null, resourceId=2131231980 ]
+1797832034.410 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.coloros.note, activityName=null, resourceId=2131232650 ]
+1797832034.412 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.daraz.android, activityName=null, resourceId=2131623938 ]
+1797832034.413 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.deepseek.chat, activityName=null, resourceId=2131492864 ]
+1797832034.418 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=5ms, IconEvent [ packageName=com.digibites.accubattery, activityName=null, resourceId=2131689472 ]
+1797832034.421 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.discord, activityName=null, resourceId=2131755065 ]
+1797832034.428 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.dts.freefiremax, activityName=null, resourceId=2131689472 ]
+1797832034.435 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.dts.freefireth, activityName=null, resourceId=2131689472 ]
+1797832034.437 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.duckpos.app, activityName=null, resourceId=2131755008 ]
+1797832034.441 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.entzib.animeheavenapp, activityName=null, resourceId=2131689472 ]
+1797832034.443 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.epf.mip, activityName=null, resourceId=2131689472 ]
+1797832034.444 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.eratart.baristashandbook, activityName=null, resourceId=2131231665 ]
+1797832034.445 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.f0x1d.logfox, activityName=null, resourceId=2131755008 ]
+1797832034.464 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=19ms, IconEvent [ packageName=com.facebook.stella, activityName=null, resourceId=2131755008 ]
+1797832034.468 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.fadcam, activityName=null, resourceId=2131755008 ]
+1797832034.469 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.freebuff.app, activityName=null, resourceId=2131623936 ]
+1797832034.469 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.ghostmode.app, activityName=null, resourceId=2131492864 ]
+1797832034.472 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.gigzlabs.bartendingschool, activityName=null, resourceId=2131689472 ]
+1797832034.474 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.github.android, activityName=null, resourceId=2131755008 ]
+1797832034.475 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.google.android.apps.adm, activityName=null, resourceId=2131820546 ]
+1797832034.477 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.google.android.apps.authenticator2, activityName=null, resourceId=2131755008 ]
+1797832034.480 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.google.android.apps.bard, activityName=null, resourceId=2131755012 ]
+1797832034.482 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.google.android.apps.credentialmanager, activityName=null, resourceId=2131689472 ]
+1797832034.485 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.google.android.apps.nbu.files, activityName=null, resourceId=2131755010 ]
+1797832034.489 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.google.android.apps.translate, activityName=null, resourceId=2131755011 ]
+1797832034.490 10766  5851  5851 W .mod.smarthertz: Unknown chunk type '200'.
+1797832034.490 10766  5851  5851 W .mod.smarthertz: Unknown chunk type '200'.
+1797832034.492 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.google.android.googlequicksearchbox, activityName=null, resourceId=2131820562 ]
+1797832034.495 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.google.android.keep, activityName=null, resourceId=2131231448 ]
+1797832034.508 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=12ms, IconEvent [ packageName=com.gozayaan.hometown, activityName=null, resourceId=2131232200 ]
+1797832034.511 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.grabtaxi.passenger, activityName=null, resourceId=2131755010 ]
+1797832034.515 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.heytap.headset, activityName=null, resourceId=2131689472 ]
+1797832034.519 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.imo.android.imoim, activityName=null, resourceId=2131232529 ]
+1797832034.521 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.infotech.mobileattendancenew, activityName=null, resourceId=2131820544 ]
+1797832034.525 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.instagram.android, activityName=null, resourceId=2131755047 ]
+1797832034.529 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.itsolution.namazshikka, activityName=null, resourceId=2131755008 ]
+1797832034.532 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.jndapp.anime.depth.live.wallpaper, activityName=null, resourceId=2131558400 ]
+1797832034.536 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.lazada.android, activityName=null, resourceId=2131623938 ]
+1797832034.540 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.lemon.lvoverseas, activityName=null, resourceId=2131231437 ]
+1797832034.542 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.lerist.andvm, activityName=null, resourceId=2131623939 ]
+1797832034.545 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.liquid.glass.pro, activityName=null, resourceId=2131755008 ]
+1797832034.548 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.luckin.client.i, activityName=null, resourceId=2131755011 ]
+1797832034.551 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.mahmutalperenunal.adaptivehz, activityName=null, resourceId=2131558400 ]
+1797832034.552 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.majician.app, activityName=null, resourceId=2131230720 ]
+1797832034.553 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.maxmpz.equalizer, activityName=null, resourceId=2131886080 ]
+1797832034.558 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.miniclip.footballstrike, activityName=null, resourceId=2131755008 ]
+1797832034.559 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.miruronative, activityName=null, resourceId=2131231024 ]
+1797832034.560 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.miunlock.app, activityName=null, resourceId=2131230720 ]
+1797832034.561 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.mod.smarthertz, activityName=null, resourceId=2131623936 ]
+1797832034.565 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.mxtech.videoplayer.pro, activityName=null, resourceId=2131689474 ]
+1797832034.566 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.myuverr.codecobo, activityName=null, resourceId=2131230720 ]
+1797832034.567 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.ngoctd.barista_training_log, activityName=null, resourceId=2131492864 ]
+1797832034.570 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.nixgames.reaction, activityName=null, resourceId=2131689472 ]
+1797832034.573 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.nuvio.app, activityName=null, resourceId=2131623936 ]
+1797832034.576 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.oceanwing.soundcore, activityName=null, resourceId=2131755010 ]
+1797832034.578 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.openai.chatgpt, activityName=null, resourceId=2131755008 ]
+1797832034.581 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.oplus.aipaper, activityName=null, resourceId=2131232296 ]
+1797832034.585 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.coloros.phonemanager, activityName=null, resourceId=2131231975 ]
+1797832034.587 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.orion.store, activityName=null, resourceId=2131492864 ]
+1797832034.588 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.porg.batt, activityName=null, resourceId=2131558400 ]
+1797832034.592 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.pubg.krmobile, activityName=null, resourceId=2131623936 ]
+1797832034.597 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.raman.coverflix, activityName=null, resourceId=2131427328 ]
+1797832034.600 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.reddit.frontpage, activityName=null, resourceId=2131755009 ]
+1797832034.603 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.ria.moneytransfer, activityName=null, resourceId=2131755008 ]
+1797832034.604 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.rk.taskmanager, activityName=null, resourceId=2131558400 ]
+1797832034.606 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.rosan.dhizuku, activityName=null, resourceId=2131623936 ]
+1797832034.611 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=5ms, IconEvent [ packageName=com.seanime.app.local, activityName=null, resourceId=2131755008 ]
+1797832034.616 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.shopee.my, activityName=null, resourceId=2131232329 ]
+1797832034.621 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.shopeepay.my, activityName=null, resourceId=2131689480 ]
+1797832034.624 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.sportzx.live, activityName=null, resourceId=2131755008 ]
+1797832034.626 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.spotiduck.music, activityName=null, resourceId=2131623936 ]
+1797832034.627 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.su.memorysnapshot, activityName=null, resourceId=2131492864 ]
+1797832034.630 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.syha01.tsuzuku, activityName=null, resourceId=2131755008 ]
+1797832034.631 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.teamviewer.teamviewer.market.mobile, activityName=null, resourceId=2131689472 ]
+1797832034.632 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.termux, activityName=null, resourceId=2131558400 ]
+1797832034.633 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.termux.api, activityName=null, resourceId=2131231335 ]
+1797832034.636 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.tranzmate, activityName=null, resourceId=2131755008 ]
+1797832034.640 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.treeteam.touchsampling, activityName=null, resourceId=2131755008 ]
+1797832034.645 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.ttshopapp.shop, activityName=null, resourceId=2131755011 ]
+1797832034.648 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.tytech.cocktails_app, activityName=null, resourceId=2131558400 ]
+1797832034.651 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.unept.leveldevil, activityName=null, resourceId=2131231221 ]
+1797832034.653 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.valetaxapp, activityName=null, resourceId=2131755008 ]
+1797832034.653 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.valhalla.thor, activityName=null, resourceId=2131623936 ]
+1797832034.656 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.wallpaperscraft.wallpaper, activityName=null, resourceId=2131689472 ]
+1797832034.660 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.waze, activityName=null, resourceId=2131689472 ]
+1797832034.664 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.whatsapp, activityName=null, resourceId=2131951618 ]
+1797832034.667 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.y.om, activityName=null, resourceId=2131755012 ]
+1797832034.670 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.yugahashimoto.andcode, activityName=null, resourceId=2131558400 ]
+1797832034.674 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.zarz.spotiflac, activityName=null, resourceId=2131558400 ]
+1797832034.675 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=ctrip.english, activityName=null, resourceId=2131755021 ]
+1797832034.680 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=dev.jason.com.google.android.inputmethod.latin, activityName=null, resourceId=2131820544 ]
+1797832034.683 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=echo.music.iad1tya, activityName=null, resourceId=2131689478 ]
+1797832034.687 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=eu.darken.sdmse, activityName=null, resourceId=2131558400 ]
+1797832034.690 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=hk.easyvan.app.client, activityName=null, resourceId=2131755008 ]
+1797832034.691 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=io.github.androidmonitor, activityName=null, resourceId=2131230720 ]
+1797832034.692 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=io.github.burakgon.stop, activityName=null, resourceId=2131230720 ]
+1797832034.694 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=io.github.dorumrr.privacyflip, activityName=null, resourceId=2131492864 ]
+1797832034.694 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=io.github.order52.tinykit, activityName=null, resourceId=2130968576 ]
+1797832034.697 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=io.github.ratul.topactivity, activityName=null, resourceId=2131755008 ]
+1797832034.699 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=io.github.rushiranpise.modulesmanager, activityName=null, resourceId=2131230720 ]
+1797832034.703 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=io.github.samolego.canta, activityName=null, resourceId=2131558400 ]
+1797832034.707 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=me.timschneeberger.shizustore, activityName=null, resourceId=2131427328 ]
+1797832034.712 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=moe.shizuku.privileged.api, activityName=null, resourceId=2131230898 ]
+1797832034.713 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=my.com.maxis.hotlink.production, activityName=null, resourceId=2131820544 ]
+1797832034.716 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=my.com.tgv.newapp, activityName=null, resourceId=2131689472 ]
+1797832034.718 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=my.com.tngdigital.ewallet, activityName=null, resourceId=2131755009 ]
+1797832034.720 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=net.metaquotes.metatrader5, activityName=null, resourceId=2131755008 ]
+1797832034.722 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=nu.gpu.nagram, activityName=null, resourceId=2131558405 ]
+1797832034.723 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=org.chromium.webapk.aec50c2346762e91f_v2, activityName=null, resourceId=2131165190 ]
+1797832034.724 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=org.lsposed.lspatch, activityName=null, resourceId=2131558400 ]
+1797832034.726 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=ru.andr7e.deviceinfohw, activityName=null, resourceId=2131623936 ]
+1797832034.728 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=sinet.startup.inDriver, activityName=null, resourceId=2131755008 ]
+1797832034.729 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=top.nkbe.npatch, activityName=null, resourceId=2131230868 ]
+1797832034.732 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=videoeditor.videorecorder.screenrecorder, activityName=null, resourceId=2131689473 ]
+1797832034.736 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=zed.rainxch.githubstore, activityName=null, resourceId=2131492864 ]
+1797832034.737 10766  5851  5851 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.android.launcher, activityName=null, resourceId=2131233300 ]
+1797832034.755 10766  5851  5851 W Activity: Slow operation Fragment dispatchResume since onResume, duration=555
+1797832034.755 10766  5851  5851 W Activity: Slow operation onPostResume since onResume, duration=555
+1797832034.755 10766  5851  5851 W Activity: Slow operation dispatchActivityPostResumed since onResume, duration=555
+1797832034.757 10766  5851  5851 I PowerHalWrapper: PowerHalWrapper.getInstance
+1797832034.758 10766  5851  5851 E .mod.smarthertz: legacy_receive_flag: 1
+1797832034.759 10766  5851  5851 I SurfaceFactory: [static] sSurfaceFactory = com.mediatek.view.impl.SurfaceFactoryImpl@e709a46
+1797832034.759 10766  5851  5890 I PowerHalWrapper: PowerHalWrapper.getInstance
+1797832034.760 10766  5851  5851 D WindowManager: Add to mViews: com.android.internal.policy.DecorView{6789cff I.E...... R.....ID 0,0-0,0 alpha=1.0 viewInfo = }[TabActivity],pkg= com.mod.smarthertz
+1797832034.768 10766  5851  5851 D ViewRootImplExtImpl: onDisplayChanged -1 for VRI android.view.ViewRootImpl@fba20f6
+1797832034.770 10766  5851  5851 D OplusScrollManager: hookActivity: ActivityInfo{e29c086 com.naprzod.smarthertz.views.TabActivity} mRTOptEnable false mStartScrollerSpringEnable false
+1797832034.770 10766  5851  5851 I Choreographer: Skipped 68 frames!  The application may be doing too much work on its main thread.
+1797832034.771 10766  5851  5851 E OplusBracketLog: [OplusViewMirrorManager] updateHostViewRootIfNeeded, not support android.view.ViewRootImpl@fba20f6
+1797832034.772 10766  5851  5851 I DynamicFramerate [AnimationInfoManager]: updatePixelSize: sPixelSize has been updated, process = com.mod.smarthertz
+1797832034.773 10766  5851  5851 D VRI[TabActivity]: WindowInsets changed: 1080x2354 statusBars:[0,120,0,0] mandatorySystemGestures:[0,152,0,0]
+1797832034.773 10766  5851  5851 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@4c4c5d0
+1797832034.825 10766  5851  5851 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=0, smallestScreenWidthDp=0, isAutolayoutSwdpModified=false, residentWS=false, scenario=0, bounds=Rect(0, 0 - 1080, 2354), isFirstDraw=true, relayoutAsync=false, flags=0, newFlags=-913309696, title=com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity
+1797832034.831 10766  5851  5851 D VRI[TabActivity]: relayoutWindow result, sizeChanged:true, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1080, 2354), mLastSurfaceSize:Point(0, 0), mWidth:-1, mHeight:-1, requestedWidth:1080, requestedHeight:2354, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2354] display=[0,0][1080,2354] parentFrame=[0,0][0,0]}, relayoutResult:3, relayoutAsync:false, mSyncSeqId:0
+1797832034.831 10766  5851  5851 W VRI[TabActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(1080, 2354), lastSurfaceSize:Point(0, 0), format:-1, blastBufferQueue:null
+1797832034.831 10766  5851  5851 D BufferQueueConsumer: [](id:16db00000000,api:0,p:-1,c:5851) connect: controlledByApp=false
+1797832034.833 10766  5851  5851 E .mod.smarthertz: [perfctl] 5851 5851 FPSGO ver:8
+1797832034.833 10766  5851  5851 E .mod.smarthertz: [perfctl] 1 1 1 1
+1797832034.833 10766  5851  5851 I Surface : Creating surface for consumer unnamed-5851-0 with slotExpansion=1 for 64 slots
+1797832034.834 10766  5851  5851 I Surface : Creating surface for consumer VRI[TabActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+1797832034.835 10766  5851  5882 D Surface : setDisconnectFlag 0
+1797832034.835 10766  5851  5882 D SurfaceExtensionQD: createThreads: VRI[TabActivity]#0(BLAST Consumer)0
+1797832034.836 10766  5851  5882 D SurfaceExtensionQD: setBuffersFormat 1
+1797832034.836 10766  5851  5882 D SurfaceExtensionQD: setUsage 2816
+1797832034.848 10766  5851  5851 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=VRI-com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity#87034)/@0xcbf4b7a,currentBufferRatio=1.0,desiredRatio=1.0
+1797832034.849 10766  5851  5851 D OplusCursorFeedback: getExtraCursorWidth
+1797832034.849 10766  5851  5851 D OplusCursorFeedback: getExtraLeftOffset
+1797832034.851 10766  5851  5851 I Quality : GetResourcesInfo:127396224,total
+1797832034.855 10766  5851  5882 I GrallocExtra: gralloc_extra_query:is_SW3D 0
+1797832035.134 10766  5851  5941 W LOG_FLOWCTRL: ==LOGS OVER PROC QUOTA(300), rows(26) bytes(1934) com.mod.smarthertz u(0) l(0) t(0) c(0) DROPPED==
+1797832035.134 10766  5851  5941 I ShizukuShell: shell rc=0 cmd=settings delete system user_refresh_rate out=Deleted 0 rows
+1797832035.134 10766  5851  5941 I ShizukuShell:  err=
+1797832035.242 10766  5851  5941 I ShizukuShell: shell rc=0 cmd=settings delete system min_refresh_rate out=Deleted 0 rows
+1797832035.242 10766  5851  5941 I ShizukuShell:  err=
+1797832035.353 10766  5851  5941 I ShizukuShell: shell rc=0 cmd=settings delete global oneplus_screen_refresh_rate out=Deleted 0 rows
+1797832035.353 10766  5851  5941 I ShizukuShell:  err=
+1797832035.463 10766  5851  5941 I ShizukuShell: shell rc=0 cmd=settings put secure refresh_rate_mode 0 out= err=
+1797832035.557 10766  5851  5851 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 0, mVsyncTime = 99853709, mIsMoving = true, mUpdated = true
+1797832035.559 10766  5851  5851 D ViewExtract: [OplusViewExtractManager] OplusViewExtractManager init com.mod.smarthertz
+1797832035.560 10766  5851  5851 I PowerHalWrapper: PowerHalWrapper.getInstance
+1797832035.605 10766  5851  5851 D OplusInputMethodManagerInternal: get inputMethodManager extension: com.android.internal.view.IInputMethodManager$Stub$Proxy@a4053fd
+1797832035.605 10766  5851  5851 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 1, mVsyncTime = 99853757, mIsMoving = false, mUpdated = true
+1797832035.605 10766  5851  5851 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+1797832035.608 10766  5851  5851 W Dravion : setCurrentItem failed
+1797832035.608 10766  5851  5851 W Dravion : java.lang.reflect.InvocationTargetException
+1797832035.608 10766  5851  5851 W Dravion : 	at java.lang.reflect.Method.invoke(Native Method)
+1797832035.608 10766  5851  5851 W Dravion : 	at com.mod.smarthertz.ui.DravionMainUi.setPage(DravionMainUi.java:441)
+1797832035.608 10766  5851  5851 W Dravion : 	at com.mod.smarthertz.ui.DravionMainUi.showSettings(DravionMainUi.java:14)
+1797832035.608 10766  5851  5851 W Dravion : 	at com.mod.smarthertz.ui.DravionMainUi$11.onClick(DravionMainUi.java:264)
+1797832035.608 10766  5851  5851 W Dravion : 	at android.view.View.performClick(View.java:8386)
+1797832035.608 10766  5851  5851 W Dravion : 	at android.view.View.performClickInternal(View.java:8345)
+1797832035.608 10766  5851  5851 W Dravion : 	at android.view.View.-$$Nest$mperformClickInternal(View.java:0)
+1797832035.608 10766  5851  5851 W Dravion : 	at android.view.View$PerformClick.run(View.java:33246)
+1797832035.608 10766  5851  5851 W Dravion : 	at android.os.Handler.handleCallback(Handler.java:1101)
+1797832035.608 10766  5851  5851 W Dravion : 	at android.os.Handler.dispatchMessageImpl(Handler.java:141)
+1797832035.608 10766  5851  5851 W Dravion : 	at android.os.Handler.dispatchMessage(Handler.java:131)
+1797832035.608 10766  5851  5851 W Dravion : 	at android.os.Looper.loopOnce(Looper.java:380)
+1797832035.608 10766  5851  5851 W Dravion : 	at android.os.Looper.loop(Looper.java:504)
+1797832035.608 10766  5851  5851 W Dravion : 	at android.app.ActivityThread.main(ActivityThread.java:10510)
+1797832035.608 10766  5851  5851 W Dravion : 	at java.lang.reflect.Method.invoke(Native Method)
+1797832035.608 10766  5851  5851 W Dravion : 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:595)
+1797832035.608 10766  5851  5851 W Dravion : 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1081)
+1797832035.608 10766  5851  5851 W Dravion : Caused by: java.lang.IllegalArgumentException: Cannot setMaxLifecycle for Fragment not attached to FragmentManager FragmentManager{ba7c89f in a{f8b0dec}}}
+1797832035.608 10766  5851  5851 W Dravion : 	at w0.a.f(:2)
+1797832035.608 10766  5851  5851 W Dravion : 	at w0.v.i(:4)
+1797832035.608 10766  5851  5851 W Dravion : 	at androidx.viewpager.widget.ViewPager.r(:2)
+1797832035.608 10766  5851  5851 W Dravion : 	at androidx.viewpager.widget.ViewPager.w(:103)
+1797832035.608 10766  5851  5851 W Dravion : 	at androidx.viewpager.widget.ViewPager.setCurrentItem(:1)
+1797832035.608 10766  5851  5851 W Dravion : 	... 17 more
+1797832035.620 10766  5851  5851 D AndroidRuntime: Shutting down VM
+1797832035.620 10766  5851  5851 E AndroidRuntime: FATAL EXCEPTION: main
+1797832035.620 10766  5851  5851 E AndroidRuntime: Process: com.mod.smarthertz, PID: 5851
+1797832035.620 10766  5851  5851 E AndroidRuntime: java.lang.IllegalArgumentException: Cannot setMaxLifecycle for Fragment not attached to FragmentManager FragmentManager{ba7c89f in a{f8b0dec}}}
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at w0.a.f(:2)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at w0.v.i(:4)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at androidx.viewpager.widget.ViewPager.r(:2)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at androidx.viewpager.widget.ViewPager$c.run(:1)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1990)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at android.view.Choreographer$CallbackRecord.run(Choreographer.java:1999)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at android.view.Choreographer.doCallbacks(Choreographer.java:1493)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at android.view.Choreographer.doFrame(Choreographer.java:1357)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at android.view.Choreographer$FrameDisplayEventReceiver.run(Choreographer.java:1973)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at android.os.Handler.handleCallback(Handler.java:1101)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at android.os.Handler.dispatchMessageImpl(Handler.java:141)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at android.os.Handler.dispatchMessage(Handler.java:131)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at android.os.Looper.loopOnce(Looper.java:380)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at android.os.Looper.loop(Looper.java:504)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at android.app.ActivityThread.main(ActivityThread.java:10510)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at java.lang.reflect.Method.invoke(Native Method)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at com.android.internal.os.RuntimeInit$MethodAndArgsCaller.run(RuntimeInit.java:595)
+1797832035.620 10766  5851  5851 E AndroidRuntime: 	at com.android.internal.os.ZygoteInit.main(ZygoteInit.java:1081)
+1797832035.650 10766  5851  5851 I Process : Quit itself,  Pid:5851  StackTrace:com.android.internal.os.RuntimeInit$KillApplicationHandler.uncaughtException:197 java.lang.ThreadGroup.uncaughtException:1129 java.lang.ThreadGroup.uncaughtException:1120 com.android.internal.os.RuntimeInitExtImpl.uncaughtExceptionExt:75 com.android.internal.os.RuntimeInit$LoggingHandler.uncaughtException:134 java.lang.Thread.dispatchUncaughtException:3381 <bottom of call stack> <bottom of call stack> <bottom of call stack> <bottom of call stack>
+1797832035.650 10766  5851  5851 I Process : Sending signal. PID: 5851 SIG: 9
+1797832036.443 10766  6033  6033 I libc    : SetHeapTaggingLevel: tag level set to 0
+1797832036.448 10766  6033  6033 I Zygote  : Process 6033 created for com.mod.smarthertz
+1797832036.448 10766  6033  6033 I .mod.smarthertz: isSwordfishLaunchAppEnabled_ 1 isSwordfishInstallAppEnabled_ 1
+1797832036.448 10766  6033  6033 I .mod.smarthertz: Using generational CollectorTypeCMC GC.
+1797832036.454 10766  6033  6033 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+1797832036.457 10766  6033  6033 I OplusGcSupressionHelper: GC suppression supported (custom ART apex / domestic)
+1797832036.457 10766  6033  6033 I OneTrace: Mark active for pid=6033? true
+1797832036.457 10766  6033  6033 D cutils-dev: otrace_set_tracing_enabled? true tag:0
+1797832036.457 10766  6033  6033 D cutils-dev: properties changed in otrace_seq_number_changed!
+1797832036.473 10766  6033  6049 D OplusActivityManager: get AMS extension: android.os.BinderProxy@6464f9b
+1797832036.474 10766  6033  6033 D CompactWindowAppManager: initCompactApplicationInfo CompactMode: , NormalMode:
+1797832036.475 10766  6033  6033 D OplusScrollToTopManager: setIsInWhiteList false
+1797832036.475 10766  6033  6033 D OplusViewDebugManager: OplusViewDebugManager Constructor android.view.debug.OplusViewDebugManager@8abfb11 [mHasViewDebugProperty true] [mHasMsgDebugProperty false] [DEBUG false] [EXTRAINFOENABLE false] [LIGHT_OS false]
+1797832036.476 10766  6033  6033 E DynamicFramerate [AnimationConfigManager]: initAnimationConfig: disable collector because all items are not enabled, processName = com.mod.smarthertz
+1797832036.478 10766  6033  6033 W libc    : Access denied finding property "ro.odm.prev.product.name"
+1797832036.478 10766  6033  6033 W libc    : Access denied finding property "ro.vendor.oplus.gundam"
+1797832036.479 10766  6033  6033 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/android.test.base.jar
+1797832036.479 10766  6033  6033 D ApplicationLoaders: Returning zygote-cached class loader: /system/framework/org.apache.http.legacy.jar
+1797832036.484 10766  6033  6033 D nativeloader: Configuring clns-9 for other apk /data/app/~~TBp4ZPXQ-VJO1HA65pjJhQ==/com.mod.smarthertz-nLehoah9juC2Wumn7dX7cQ==/base.apk. target_sdk_version=22, uses_libraries=, library_path=/data/app/~~TBp4ZPXQ-VJO1HA65pjJhQ==/com.mod.smarthertz-nLehoah9juC2Wumn7dX7cQ==/lib/arm64:/system/fake-libs64:/data/app/~~TBp4ZPXQ-VJO1HA65pjJhQ==/com.mod.smarthertz-nLehoah9juC2Wumn7dX7cQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.mod.smarthertz
+1797832036.484 10766  6033  6033 D nativeloader: Extending system_exposed_libraries: libapuwareapusys_v2.mtk.so:libapuwarexrp_v2.mtk.so:libapuwareutils_v2.mtk.so:libapuwareaiste.mtk.so:libneuronusdk_adapter.mtk.so:libtflite_mtk.mtk.so:libmvpu_runtime.mtk.so:libmvpu_runtime_pub.mtk.so:libmvpu_engine_pub.mtk.so:libmvpu_pattern_pub.mtk.so:libmvpuop_mtk_cv.mtk.so:libmvpuop_mtk_nn.mtk.so:libmvpu_runtime_25.mtk.so:libmvpu_runtime_25_pub.mtk.so:libmvpu_engine_25_pub.mtk.so:libmvpu_pattern_25_pub.mtk.so:libmvpuop25_mtk_cv.mtk.so:libmvpuop25_mtk_nn.mtk.so:libmvpu_config.mtk.so:libmvpu_engine_30.mtk.so:libmvpu_pattern_30.mtk.so:libmvpu_cic_ci_compiler_30.mtk.so:libmvpu_runtime_30.mtk.so:libmvpu_clc_30_mvpu_debuginfo.mtk.so:libmvpu_clc_30_mvpu_elf.mtk.so:libmvpu_clc_30_mvpu_utility.mtk.so:libneuronservice_adapter.mtk.so:libneuron_sys_util.mtk.so:libmvpuop30_mtk_nn.mtk.so:libneuronusdk_adapter.9.mtk.so:libmvpu_cic_ci_compiler_31.mtk.so:libmvpu_engine_31.mtk.so:libmvpu_pattern_31.mtk.so:libmvpu_runtime_31.mtk.so:libmvpuop31_mtk_nn.mtk.so:libneuronusdk_adapter.10.mtk.so
+1797832036.489 10766  6033  6033 V GraphicsEnvironment: Currently set values for:
+1797832036.489 10766  6033  6033 V GraphicsEnvironment:   angle_gl_driver_selection_pkgs=[]
+1797832036.489 10766  6033  6033 V GraphicsEnvironment:   angle_gl_driver_selection_values=[]
+1797832036.489 10766  6033  6033 V GraphicsEnvironment: com.mod.smarthertz is not listed in per-application setting
+1797832036.489 10766  6033  6033 V GraphicsEnvironment: No special selections for ANGLE, returning default driver choice
+1797832036.489 10766  6033  6033 V GraphicsEnvironment: App is not on the allowlist for updatable production driver.
+1797832036.490 10766  6033  6033 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:-1
+1797832036.491 10766  6033  6033 D SurfaceSyncGroup: preCreateSurfaceSyncGroupTimerThread
+1797832036.491 10766  6033  6033 D osense-omq-OplusMessageQueuePrioritize: init: success
+1797832036.492 10766  6033  6069 D osense-omq-OplusMessageQueuePrioritize: fromBundle: bundle=Bundle[mParcelledData.dataSize=232]
+1797832036.493 10766  6033  6033 D ShizukuProvider: Initialize Sui: false
+1797832036.493 10766  6033  6069 W osense-omq-OplusMessageQueuePrioritize: onRusConfigChanged: mUid=10766mPkgName=com.mod.smarthertz , mIsFeatureEnabled=true , isBaseAllowed=true , PrioritizeConfig{mFeatureEnabled=true, mSceneTypeList=[launch, scroll, danmu], mPreemptCountThreshold=2, mMessageTypeList=[0, 1]}
+1797832036.498 10766  6033  6055 D ShizukuProvider: binder received
+1797832036.498 10766  6033  6033 D ActivityLaunchMetrics: com.naprzod.smarthertz.views.TabActivity onStart: no valid click (ignored)
+1797832036.499 10766  6033  6033 I HWUI    : SupportApps size 0
+1797832036.499 10766  6033  6033 D .mod.smarthertz: static T *android::ExtensionsLoader<android::SchedAssistExtFactory>::createInstance(const char *, const char *) [T = android::SchedAssistExtFactory](64bit) : createExtendedFactory @ libSchedAssistExtImpl.so
+1797832036.500 10766  6033  6033 D .mod.smarthertz: static void android::ExtensionsLoader<android::SchedAssistExtFactory>::loadLib(const char *) [T = android::SchedAssistExtFactory]: Opened libSchedAssistExtImpl.so
+1797832036.500 10766  6033  6033 E SchedAssist: open sharedFd failed with error=No such file or directory
+1797832036.500 10766  6033  6033 E SchedAssist: open sharedFd failed with error=No such file or directory
+1797832036.500 10766  6033  6033 E SchedAssist: open sharedFd failed with error=Permission denied
+1797832036.500 10766  6033  6033 E SchedAssist: open sharedFd failed with error=Permission denied
+1797832036.500 10766  6033  6033 E SchedAssist: open sharedFd failed with error=Permission denied
+1797832036.500 10766  6033  6074 E .mod.smarthertz: [ALTAIR]: process='com.mod.smarthertz' => enabled=0
+1797832036.502 10766  6033  6074 D Surface : static T *android::ExtensionsLoader<android::GuiExtFactory>::createInstance(const char *, const char *) [T = android::GuiExtFactory](64bit) : createExtendedFactory @ libguiextimpl.so
+1797832036.502 10766  6033  6074 D Surface : static void android::ExtensionsLoader<android::GuiExtFactory>::loadLib(const char *) [T = android::GuiExtFactory]: Opened libguiextimpl.so
+1797832036.502 10766  6033  6074 D OplusGraphicsEvent: OplusGraphicsEventListener create now!
+1797832036.502 10766  6033  6074 D OplusGraphicsEvent: addEventListener success!
+1797832036.502 10766  6033  6074 D .mod.smarthertz: static T *android::ExtensionsLoader<android::SchedAssistExtFactory>::createInstance(const char *, const char *) [T = android::SchedAssistExtFactory](64bit) : createExtendedFactory @ libSchedAssistExtImpl.so
+1797832036.503 10766  6033  6074 D .mod.smarthertz: static void android::ExtensionsLoader<android::SchedAssistExtFactory>::loadLib(const char *) [T = android::SchedAssistExtFactory]: Opened libSchedAssistExtImpl.so
+1797832036.503 10766  6033  6074 I DisplayManager: Choreographer implicitly registered for the refresh rate.
+1797832036.503 10766  6033  6033 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+1797832036.503 10766  6033  6052 D ShizukuProvider: sendBinder is called when already a living binder
+1797832036.503 10766  6033  6074 D vulkan  : searching for layers in '/data/app/~~TBp4ZPXQ-VJO1HA65pjJhQ==/com.mod.smarthertz-nLehoah9juC2Wumn7dX7cQ==/lib/arm64'
+1797832036.504 10766  6033  6074 D vulkan  : searching for layers in '/data/app/~~TBp4ZPXQ-VJO1HA65pjJhQ==/com.mod.smarthertz-nLehoah9juC2Wumn7dX7cQ==/base.apk!/lib/arm64-v8a'
+1797832036.504 10766  6033  6074 D .mod.smarthertz: static T *android::ExtensionsLoader<android::EglExtFactory>::createInstance(const char *, const char *) [T = android::EglExtFactory](64bit) : createExtendedFactory @ libeglextimpl.so
+1797832036.504 10766  6033  6074 D .mod.smarthertz: static void android::ExtensionsLoader<android::EglExtFactory>::loadLib(const char *) [T = android::EglExtFactory]: Opened libeglextimpl.so
+1797832036.505 10766  6033  6074 D colorx  : I can't find colorx layer , let's enumerate colorx layers first.
+1797832036.506 10766  6033  6055 I ShizukuApplication: attachApplication
+1797832036.507 10766  6033  6074 I mali-WL : Loaded config from file: /my_product/vendor/etc/crc.cfg (2 packages)
+1797832036.507 10766  6033  6074 I mali-WL : GPU config initialized successfully for package: com.mod.smarthertz
+1797832036.507 10766  6033  6074 D MMUD    : mtk_memory_debug_init com.mod.smarthertz 0x6f052f8000
+1797832036.508 10766  6033  6074 D MMUD    : get_leak_baseline 3246391296
+1797832036.509 10766  6033  6033 D OplusScrollManager: hookActivity: ActivityInfo{e29c086 com.naprzod.smarthertz.views.TabActivity} mRTOptEnable false mStartScrollerSpringEnable false
+1797832036.509 10766  6033  6033 D DesktopExperienceFlags: Toggle override initialized to: false
+1797832036.521 10766  6033  6033 I HWUI    : UniResMgr enable=0 pid=6033
+1797832036.522 10766  6033  6033 D OplusPredictiveBackController: initPredictiveBackConfig for com.naprzod.smarthertz.views.TabActivity@9c6f3f8 initPredictiveBackConfig mShouldInterceptKeyEvent false
+1797832036.524 10766  6033  6033 I oplus.android.OplusFrameworkFactoryImpl: Unknow feature:IOplusTextViewRTLUtilForUG
+1797832036.526 10766  6033  6033 E OplusCustomizeRestrictionManager: sInstance is null, start a new sInstance
+1797832036.528 10766  6033  6033 I HWUI    : Using FreeType backend (prop=Auto)
+1797832036.535 10766  6033  6033 D ScrollOptimizationHelper: can't find the config file for optimizaiton
+1797832036.535 10766  6033  6033 D ScrollOptimizationHelper: will not debug for debug is false
+1797832036.538 10766  6033  6033 D nativeloader: Load libpowerhalwrap_jni.so using system ns (caller=/system_ext/framework/mediatek-framework.jar): ok
+1797832036.538 10766  6033  6033 I PowerHalWrapper: PowerHalWrapper.getInstance
+1797832036.538 10766  6033  6033 I PowerHalWrapper: PowerHalWrapper.getInstance
+1797832036.538 10766  6033  6033 W BoostModuleDispatcher: Not found identify scenario.
+1797832036.543 10766  6033  6033 D OplusInputMethodUtil: init sDebug to false, init sDebugIme to false, init sAlwaysOn to false
+1797832036.543 10766  6033  6033 D OplusInputMethodUtil: updateDebugToClass InputMethodManager.DEBUG = false
+1797832036.543 10766  6033  6033 D OplusInputMethodUtil: updateDebugToClass ImeFocusController.DEBUG = false
+1797832036.543 10766  6033  6033 D OplusInputMethodUtil: updateDebugToClass InsetsController.DEBUG = false
+1797832036.543 10766  6033  6033 D OplusInputMethodUtil: updateDebugToClass ImeBackCallbackProxy.DEBUG = false
+1797832036.543 10766  6033  6033 D OplusInputMethodUtil: updateDebugToClass BaseInputConnection.DEBUG = false
+1797832036.543 10766  6033  6033 D OplusInputMethodUtil: updateDebugToClass EditableInputConnection.DEBUG = false
+1797832036.543 10766  6033  6033 D OplusInputMethodUtil: updateDebugToClass RemoteInputConnectionImpl.DEBUG = false
+1797832036.546 10766  6033  6033 W BoostModuleDispatcher: Not found identify scenario.
+1797832036.551 10766  6033  6033 I DISPLAY_HELPER: Detected modes: [60, 90, 120]
+1797832036.561 10766  6033  6033 D ActivityThread: ComponentInfo{com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity} checkFinished=false 2
+1797832036.561 10766  6033  6033 D ResourcesManagerExtImpl: applyConfigurationToAppResourcesLocked app.getDisplayId() return callback.displayId:0
+1797832036.576 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.android.contacts, activityName=null, resourceId=2131232052 ]
+1797832036.579 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.android.mms, activityName=null, resourceId=2131232346 ]
+1797832036.586 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.android.settings, activityName=null, resourceId=2131234200 ]
+1797832036.591 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.android.vending, activityName=null, resourceId=2131820549 ]
+1797832036.594 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.coloros.gallery3d, activityName=null, resourceId=2131231714 ]
+1797832036.597 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.heytap.browser, activityName=null, resourceId=2131236645 ]
+1797832036.603 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.oplus.camera, activityName=null, resourceId=2131623936 ]
+1797832036.606 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.oplus.games, activityName=null, resourceId=2131232225 ]
+1797832036.609 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=app.morphe.android.apps.photos, activityName=null, resourceId=2131820550 ]
+1797832036.612 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=app.morphe.android.youtube, activityName=null, resourceId=2131820570 ]
+1797832036.617 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=app.rvx.android.youtube, activityName=null, resourceId=2131820567 ]
+1797832036.620 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.adobe.lrmobile, activityName=null, resourceId=2131820550 ]
+1797832036.623 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.android.chrome, activityName=null, resourceId=2131297330 ]
+1797832036.628 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.appsisle.developerassistant, activityName=null, resourceId=2131689472 ]
+1797832036.630 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.aurora.store, activityName=null, resourceId=2131623936 ]
+1797832036.634 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.coloros.ocrscanner, activityName=null, resourceId=2131232008 ]
+1797832036.639 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.free.vpn.super.hotspot.open, activityName=null, resourceId=2131820545 ]
+1797832036.643 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.google.android.apps.docs, activityName=null, resourceId=2131231970 ]
+1797832036.648 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.google.android.apps.docs.editors.docs, activityName=null, resourceId=2131232565 ]
+1797832036.651 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.google.android.apps.docs.editors.sheets, activityName=null, resourceId=2131232599 ]
+1797832036.652 10766  6033  6033 W .mod.smarthertz: Unknown chunk type '200'.
+1797832036.652 10766  6033  6033 W .mod.smarthertz: Unknown chunk type '200'.
+1797832036.652 10766  6033  6033 W .mod.smarthertz: Unknown chunk type '200'.
+1797832036.656 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.google.android.apps.maps, activityName=null, resourceId=2131820567 ]
+1797832036.658 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.google.android.apps.walletnfcrel, activityName=null, resourceId=2131820551 ]
+1797832036.660 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.google.android.calculator, activityName=null, resourceId=2131820546 ]
+1797832036.664 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.google.android.calendar, activityName=null, resourceId=2131231127 ]
+1797832036.671 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=6ms, IconEvent [ packageName=com.google.android.deskclock, activityName=null, resourceId=2131820544 ]
+1797832036.674 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.google.android.gm, activityName=null, resourceId=2131820577 ]
+1797832036.676 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.mardous.booming, activityName=null, resourceId=2131755008 ]
+1797832036.677 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.mixplorer, activityName=null, resourceId=2131427342 ]
+1797832036.684 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=7ms, IconEvent [ packageName=com.oplus.consumerIRApp, activityName=null, resourceId=2131231889 ]
+1797832036.687 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.spotify.music, activityName=null, resourceId=2131689472 ]
+1797832036.689 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.truecaller, activityName=null, resourceId=2131755009 ]
+1797832036.690 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=ee.mtakso.client, activityName=null, resourceId=2131689472 ]
+1797832036.694 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=idm.internet.download.manageq, activityName=null, resourceId=2131755014 ]
+1797832036.698 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=idm.internet.download.manager, activityName=null, resourceId=2131755014 ]
+1797832036.702 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=idm.internet.download.manager.adm.lite, activityName=null, resourceId=2131623936 ]
+1797832036.703 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=io.github.muntashirakon.AppManager, activityName=null, resourceId=2131689474 ]
+1797832036.707 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=moe.rukamori.archivetune, activityName=null, resourceId=2131623936 ]
+1797832036.710 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=org.xbet.client1, activityName=null, resourceId=2131755013 ]
+1797832036.711 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=ru.maximoff.apktool, activityName=null, resourceId=2130903040 ]
+1797832036.711 10766  6033  6033 I incfs   : Initial API level of the device: 36
+1797832036.711 10766  6033  6033 W libc    : Access denied finding property "ro.incremental.enable"
+1797832036.711 10766  6033  6033 I incfs   : ro.incremental.enable: on
+1797832036.711 10766  6033  6033 I incfs   : IncFs_Features: v2
+1797832036.712 10766  6033  6033 I incfs-mounts: [incfs] Loaded incremental-fs mount info: 2 instances, 4 mount points
+1797832036.716 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=two.player.friends.multiplayer.together.player2, activityName=null, resourceId=2131623938 ]
+1797832036.718 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.android.documentsui, activityName=null, resourceId=2131820544 ]
+1797832036.720 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.android.stk, activityName=null, resourceId=2131231454 ]
+1797832036.721 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.coloros.digitalwellbeing, activityName=null, resourceId=2131231270 ]
+1797832036.722 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.heytap.market, activityName=null, resourceId=2131689476 ]
+1797832036.725 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.oplus.aimemory, activityName=null, resourceId=2131820549 ]
+1797832036.726 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=ai.perplexity.app.android, activityName=null, resourceId=2131689472 ]
+1797832036.727 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=ai.x.grok, activityName=null, resourceId=2131755008 ]
+1797832036.730 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=ai.x.grok.intune, activityName=null, resourceId=2131755008 ]
+1797832036.731 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=app.morphe.android.apps.youtube.music, activityName=null, resourceId=2131820586 ]
+1797832036.732 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=app.morphe.manager, activityName=null, resourceId=2131492881 ]
+1797832036.733 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=app.revanced.android.gms, activityName=null, resourceId=2131689474 ]
+1797832036.737 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=app.vger.voyager, activityName=null, resourceId=2131492872 ]
+1797832036.739 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=app.xangetsu, activityName=null, resourceId=2131492864 ]
+1797832036.740 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=bin.mt.plus, activityName=null, resourceId=2131755008 ]
+1797832036.742 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=ch.protonvpn.android, activityName=null, resourceId=2131755008 ]
+1797832036.745 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.alibaba.aliexpresshd, activityName=null, resourceId=2131689473 ]
+1797832036.747 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.allanime.animechicken, activityName=null, resourceId=2131689473 ]
+1797832036.749 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.alltrails.alltrails, activityName=null, resourceId=2131755008 ]
+1797832036.750 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.anthropic.claude, activityName=null, resourceId=2131820544 ]
+1797832036.753 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.arslan.customanimator, activityName=null, resourceId=2131427328 ]
+1797832036.757 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.cimb.cimbocto, activityName=null, resourceId=2131755010 ]
+1797832036.758 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.coloros.filemanager, activityName=null, resourceId=2131231980 ]
+1797832036.760 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.coloros.note, activityName=null, resourceId=2131232650 ]
+1797832036.762 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.daraz.android, activityName=null, resourceId=2131623938 ]
+1797832036.763 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.deepseek.chat, activityName=null, resourceId=2131492864 ]
+1797832036.769 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=6ms, IconEvent [ packageName=com.digibites.accubattery, activityName=null, resourceId=2131689472 ]
+1797832036.771 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.discord, activityName=null, resourceId=2131755065 ]
+1797832036.778 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.dts.freefiremax, activityName=null, resourceId=2131689472 ]
+1797832036.785 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.dts.freefireth, activityName=null, resourceId=2131689472 ]
+1797832036.788 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.duckpos.app, activityName=null, resourceId=2131755008 ]
+1797832036.792 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.entzib.animeheavenapp, activityName=null, resourceId=2131689472 ]
+1797832036.794 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.epf.mip, activityName=null, resourceId=2131689472 ]
+1797832036.795 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.eratart.baristashandbook, activityName=null, resourceId=2131231665 ]
+1797832036.796 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.f0x1d.logfox, activityName=null, resourceId=2131755008 ]
+1797832036.816 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=20ms, IconEvent [ packageName=com.facebook.stella, activityName=null, resourceId=2131755008 ]
+1797832036.820 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.fadcam, activityName=null, resourceId=2131755008 ]
+1797832036.821 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.freebuff.app, activityName=null, resourceId=2131623936 ]
+1797832036.822 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.ghostmode.app, activityName=null, resourceId=2131492864 ]
+1797832036.825 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.gigzlabs.bartendingschool, activityName=null, resourceId=2131689472 ]
+1797832036.826 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.github.android, activityName=null, resourceId=2131755008 ]
+1797832036.828 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.google.android.apps.adm, activityName=null, resourceId=2131820546 ]
+1797832036.830 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.google.android.apps.authenticator2, activityName=null, resourceId=2131755008 ]
+1797832036.834 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.google.android.apps.bard, activityName=null, resourceId=2131755012 ]
+1797832036.835 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.google.android.apps.credentialmanager, activityName=null, resourceId=2131689472 ]
+1797832036.838 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.google.android.apps.nbu.files, activityName=null, resourceId=2131755010 ]
+1797832036.842 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.google.android.apps.translate, activityName=null, resourceId=2131755011 ]
+1797832036.843 10766  6033  6033 W .mod.smarthertz: Unknown chunk type '200'.
+1797832036.843 10766  6033  6033 W .mod.smarthertz: Unknown chunk type '200'.
+1797832036.845 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.google.android.googlequicksearchbox, activityName=null, resourceId=2131820562 ]
+1797832036.848 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.google.android.keep, activityName=null, resourceId=2131231448 ]
+1797832036.861 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=12ms, IconEvent [ packageName=com.gozayaan.hometown, activityName=null, resourceId=2131232200 ]
+1797832036.864 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.grabtaxi.passenger, activityName=null, resourceId=2131755010 ]
+1797832036.869 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.heytap.headset, activityName=null, resourceId=2131689472 ]
+1797832036.873 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.imo.android.imoim, activityName=null, resourceId=2131232529 ]
+1797832036.874 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.infotech.mobileattendancenew, activityName=null, resourceId=2131820544 ]
+1797832036.878 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.instagram.android, activityName=null, resourceId=2131755047 ]
+1797832036.882 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.itsolution.namazshikka, activityName=null, resourceId=2131755008 ]
+1797832036.885 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.jndapp.anime.depth.live.wallpaper, activityName=null, resourceId=2131558400 ]
+1797832036.889 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.lazada.android, activityName=null, resourceId=2131623938 ]
+1797832036.892 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.lemon.lvoverseas, activityName=null, resourceId=2131231437 ]
+1797832036.893 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.lerist.andvm, activityName=null, resourceId=2131623939 ]
+1797832036.896 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.liquid.glass.pro, activityName=null, resourceId=2131755008 ]
+1797832036.899 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.luckin.client.i, activityName=null, resourceId=2131755011 ]
+1797832036.902 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.mahmutalperenunal.adaptivehz, activityName=null, resourceId=2131558400 ]
+1797832036.903 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.majician.app, activityName=null, resourceId=2131230720 ]
+1797832036.904 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.maxmpz.equalizer, activityName=null, resourceId=2131886080 ]
+1797832036.909 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.miniclip.footballstrike, activityName=null, resourceId=2131755008 ]
+1797832036.910 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.miruronative, activityName=null, resourceId=2131231024 ]
+1797832036.911 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.miunlock.app, activityName=null, resourceId=2131230720 ]
+1797832036.912 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.mod.smarthertz, activityName=null, resourceId=2131623936 ]
+1797832036.915 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.mxtech.videoplayer.pro, activityName=null, resourceId=2131689474 ]
+1797832036.916 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.myuverr.codecobo, activityName=null, resourceId=2131230720 ]
+1797832036.918 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.ngoctd.barista_training_log, activityName=null, resourceId=2131492864 ]
+1797832036.920 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.nixgames.reaction, activityName=null, resourceId=2131689472 ]
+1797832036.924 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.nuvio.app, activityName=null, resourceId=2131623936 ]
+1797832036.927 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.oceanwing.soundcore, activityName=null, resourceId=2131755010 ]
+1797832036.928 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.openai.chatgpt, activityName=null, resourceId=2131755008 ]
+1797832036.931 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.oplus.aipaper, activityName=null, resourceId=2131232296 ]
+1797832036.934 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.coloros.phonemanager, activityName=null, resourceId=2131231975 ]
+1797832036.935 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.orion.store, activityName=null, resourceId=2131492864 ]
+1797832036.936 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.porg.batt, activityName=null, resourceId=2131558400 ]
+1797832036.939 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.pubg.krmobile, activityName=null, resourceId=2131623936 ]
+1797832036.943 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=com.raman.coverflix, activityName=null, resourceId=2131427328 ]
+1797832036.946 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.reddit.frontpage, activityName=null, resourceId=2131755009 ]
+1797832036.947 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.ria.moneytransfer, activityName=null, resourceId=2131755008 ]
+1797832036.948 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.rk.taskmanager, activityName=null, resourceId=2131558400 ]
+1797832036.949 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.rosan.dhizuku, activityName=null, resourceId=2131623936 ]
+1797832036.955 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=5ms, IconEvent [ packageName=com.seanime.app.local, activityName=null, resourceId=2131755008 ]
+1797832036.959 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.shopee.my, activityName=null, resourceId=2131232329 ]
+1797832036.963 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.shopeepay.my, activityName=null, resourceId=2131689480 ]
+1797832036.965 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.sportzx.live, activityName=null, resourceId=2131755008 ]
+1797832036.967 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.spotiduck.music, activityName=null, resourceId=2131623936 ]
+1797832036.968 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.su.memorysnapshot, activityName=null, resourceId=2131492864 ]
+1797832036.971 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.syha01.tsuzuku, activityName=null, resourceId=2131755008 ]
+1797832036.973 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.teamviewer.teamviewer.market.mobile, activityName=null, resourceId=2131689472 ]
+1797832036.973 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.termux, activityName=null, resourceId=2131558400 ]
+1797832036.974 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=com.termux.api, activityName=null, resourceId=2131231335 ]
+1797832036.978 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.tranzmate, activityName=null, resourceId=2131755008 ]
+1797832036.982 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.treeteam.touchsampling, activityName=null, resourceId=2131755008 ]
+1797832036.986 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.ttshopapp.shop, activityName=null, resourceId=2131755011 ]
+1797832036.989 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.tytech.cocktails_app, activityName=null, resourceId=2131558400 ]
+1797832036.992 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.unept.leveldevil, activityName=null, resourceId=2131231221 ]
+1797832036.994 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.valetaxapp, activityName=null, resourceId=2131755008 ]
+1797832036.995 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.valhalla.thor, activityName=null, resourceId=2131623936 ]
+1797832036.997 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.wallpaperscraft.wallpaper, activityName=null, resourceId=2131689472 ]
+1797832037.000 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.waze, activityName=null, resourceId=2131689472 ]
+1797832037.004 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.whatsapp, activityName=null, resourceId=2131951618 ]
+1797832037.007 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.y.om, activityName=null, resourceId=2131755012 ]
+1797832037.010 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=com.yugahashimoto.andcode, activityName=null, resourceId=2131558400 ]
+1797832037.014 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=com.zarz.spotiflac, activityName=null, resourceId=2131558400 ]
+1797832037.015 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=ctrip.english, activityName=null, resourceId=2131755021 ]
+1797832037.020 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=dev.jason.com.google.android.inputmethod.latin, activityName=null, resourceId=2131820544 ]
+1797832037.023 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=echo.music.iad1tya, activityName=null, resourceId=2131689478 ]
+1797832037.027 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=eu.darken.sdmse, activityName=null, resourceId=2131558400 ]
+1797832037.030 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=hk.easyvan.app.client, activityName=null, resourceId=2131755008 ]
+1797832037.031 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=io.github.androidmonitor, activityName=null, resourceId=2131230720 ]
+1797832037.031 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=io.github.burakgon.stop, activityName=null, resourceId=2131230720 ]
+1797832037.033 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=io.github.dorumrr.privacyflip, activityName=null, resourceId=2131492864 ]
+1797832037.034 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=io.github.order52.tinykit, activityName=null, resourceId=2130968576 ]
+1797832037.037 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=io.github.ratul.topactivity, activityName=null, resourceId=2131755008 ]
+1797832037.039 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=io.github.rushiranpise.modulesmanager, activityName=null, resourceId=2131230720 ]
+1797832037.042 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=io.github.samolego.canta, activityName=null, resourceId=2131558400 ]
+1797832037.046 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=me.timschneeberger.shizustore, activityName=null, resourceId=2131427328 ]
+1797832037.051 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=4ms, IconEvent [ packageName=moe.shizuku.privileged.api, activityName=null, resourceId=2131230898 ]
+1797832037.052 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=my.com.maxis.hotlink.production, activityName=null, resourceId=2131820544 ]
+1797832037.055 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=my.com.tgv.newapp, activityName=null, resourceId=2131689472 ]
+1797832037.058 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=my.com.tngdigital.ewallet, activityName=null, resourceId=2131755009 ]
+1797832037.061 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=net.metaquotes.metatrader5, activityName=null, resourceId=2131755008 ]
+1797832037.063 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=nu.gpu.nagram, activityName=null, resourceId=2131558405 ]
+1797832037.064 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=org.chromium.webapk.aec50c2346762e91f_v2, activityName=null, resourceId=2131165190 ]
+1797832037.065 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=org.lsposed.lspatch, activityName=null, resourceId=2131558400 ]
+1797832037.067 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=ru.andr7e.deviceinfohw, activityName=null, resourceId=2131623936 ]
+1797832037.069 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=sinet.startup.inDriver, activityName=null, resourceId=2131755008 ]
+1797832037.070 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=0ms, IconEvent [ packageName=top.nkbe.npatch, activityName=null, resourceId=2131230868 ]
+1797832037.073 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=2ms, IconEvent [ packageName=videoeditor.videorecorder.screenrecorder, activityName=null, resourceId=2131689473 ]
+1797832037.077 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=3ms, IconEvent [ packageName=zed.rainxch.githubstore, activityName=null, resourceId=2131492864 ]
+1797832037.079 10766  6033  6033 V IconDebug: IconEvent finish: result=LOAD_ITEM_ICON_WITHOUT_EDIT_SUCCESS, duration=1ms, IconEvent [ packageName=com.android.launcher, activityName=null, resourceId=2131233300 ]
+1797832037.096 10766  6033  6033 W Activity: Slow operation Fragment dispatchResume since onResume, duration=535
+1797832037.096 10766  6033  6033 W Activity: Slow operation onPostResume since onResume, duration=535
+1797832037.096 10766  6033  6033 W Activity: Slow operation dispatchActivityPostResumed since onResume, duration=535
+1797832037.097 10766  6033  6033 I PowerHalWrapper: PowerHalWrapper.getInstance
+1797832037.098 10766  6033  6033 E .mod.smarthertz: legacy_receive_flag: 1
+1797832037.099 10766  6033  6033 I SurfaceFactory: [static] sSurfaceFactory = com.mediatek.view.impl.SurfaceFactoryImpl@e709a46
+1797832037.099 10766  6033  6085 I PowerHalWrapper: PowerHalWrapper.getInstance
+1797832037.100 10766  6033  6033 D WindowManager: Add to mViews: com.android.internal.policy.DecorView{6789cff I.E...... R.....ID 0,0-0,0 alpha=1.0 viewInfo = }[TabActivity],pkg= com.mod.smarthertz
+1797832037.107 10766  6033  6033 D ViewRootImplExtImpl: onDisplayChanged -1 for VRI android.view.ViewRootImpl@fba20f6
+1797832037.108 10766  6033  6033 D OplusScrollManager: hookActivity: ActivityInfo{e29c086 com.naprzod.smarthertz.views.TabActivity} mRTOptEnable false mStartScrollerSpringEnable false
+1797832037.108 10766  6033  6033 I Choreographer: Skipped 66 frames!  The application may be doing too much work on its main thread.
+1797832037.109 10766  6033  6033 E OplusBracketLog: [OplusViewMirrorManager] updateHostViewRootIfNeeded, not support android.view.ViewRootImpl@fba20f6
+1797832037.109 10766  6033  6033 I DynamicFramerate [AnimationInfoManager]: updatePixelSize: sPixelSize has been updated, process = com.mod.smarthertz
+1797832037.110 10766  6033  6033 D VRI[TabActivity]: WindowInsets changed: 1080x2354 statusBars:[0,120,0,0] mandatorySystemGestures:[0,152,0,0]
+1797832037.110 10766  6033  6033 D WindowOnBackDispatcher: setTopOnBackInvokedCallback (unwrapped): android.view.ViewRootImpl$$ExternalSyntheticLambda14@4c4c5d0
+1797832037.163 10766  6033  6033 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=0, smallestScreenWidthDp=0, isAutolayoutSwdpModified=false, residentWS=false, scenario=0, bounds=Rect(0, 0 - 1080, 2354), isFirstDraw=true, relayoutAsync=false, flags=0, newFlags=-913309696, title=com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity
+1797832037.169 10766  6033  6033 D VRI[TabActivity]: relayoutWindow result, sizeChanged:true, surfaceControlChanged:true, transformHintChanged:false, mSurfaceSize:Point(1080, 2354), mLastSurfaceSize:Point(0, 0), mWidth:-1, mHeight:-1, requestedWidth:1080, requestedHeight:2354, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:true, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2354] display=[0,0][1080,2354] parentFrame=[0,0][0,0]}, relayoutResult:3, relayoutAsync:false, mSyncSeqId:0
+1797832037.169 10766  6033  6033 W VRI[TabActivity]: updateBlastSurfaceIfNeeded, surfaceSize:Point(1080, 2354), lastSurfaceSize:Point(0, 0), format:-1, blastBufferQueue:null
+1797832037.169 10766  6033  6033 D BufferQueueConsumer: [](id:179100000000,api:0,p:-1,c:6033) connect: controlledByApp=false
+1797832037.170 10766  6033  6033 E .mod.smarthertz: [perfctl] 6033 6033 FPSGO ver:8
+1797832037.170 10766  6033  6033 E .mod.smarthertz: [perfctl] 1 1 1 1
+1797832037.171 10766  6033  6033 I Surface : Creating surface for consumer unnamed-6033-0 with slotExpansion=1 for 64 slots
+1797832037.172 10766  6033  6033 I Surface : Creating surface for consumer VRI[TabActivity]#0(BLAST Consumer)0 with slotExpansion=1 for 64 slots
+1797832037.173 10766  6033  6074 D Surface : setDisconnectFlag 0
+1797832037.173 10766  6033  6074 D SurfaceExtensionQD: createThreads: VRI[TabActivity]#0(BLAST Consumer)0
+1797832037.174 10766  6033  6074 D SurfaceExtensionQD: setBuffersFormat 1
+1797832037.174 10766  6033  6074 D SurfaceExtensionQD: setUsage 2816
+1797832037.183 10766  6033  6033 I SurfaceControl:  setExtendedRangeBrightness sc=Surface(name=VRI-com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity#87061)/@0xcbf4b7a,currentBufferRatio=1.0,desiredRatio=1.0
+1797832037.184 10766  6033  6033 D OplusCursorFeedback: getExtraCursorWidth
+1797832037.184 10766  6033  6033 D OplusCursorFeedback: getExtraLeftOffset
+1797832037.185 10766  6033  6033 I Quality : GetResourcesInfo:121553792,total
+1797832037.189 10766  6033  6074 I GrallocExtra: gralloc_extra_query:is_SW3D 0
+1797832037.468 10766  6033  6159 W LOG_FLOWCTRL: ==LOGS OVER PROC QUOTA(300), rows(26) bytes(1934) com.mod.smarthertz u(0) l(0) t(0) c(0) DROPPED==
+1797832037.468 10766  6033  6159 I ShizukuShell: shell rc=0 cmd=settings delete system user_refresh_rate out=Deleted 0 rows
+1797832037.468 10766  6033  6159 I ShizukuShell:  err=
+1797832037.578 10766  6033  6159 I ShizukuShell: shell rc=0 cmd=settings delete system min_refresh_rate out=Deleted 0 rows
+1797832037.578 10766  6033  6159 I ShizukuShell:  err=
+1797832037.679 10766  6033  6033 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 0, mVsyncTime = 99855831, mIsMoving = true, mUpdated = true
+1797832037.681 10766  6033  6033 D ViewExtract: [OplusViewExtractManager] OplusViewExtractManager init com.mod.smarthertz
+1797832037.682 10766  6033  6033 I PowerHalWrapper: PowerHalWrapper.getInstance
+1797832037.688 10766  6033  6159 I ShizukuShell: shell rc=0 cmd=settings delete global oneplus_screen_refresh_rate out=Deleted 0 rows
+1797832037.688 10766  6033  6159 I ShizukuShell:  err=
+1797832037.724 10766  6033  6033 D OplusInputMethodManagerInternal: get inputMethodManager extension: com.android.internal.view.IInputMethodManager$Stub$Proxy@8570ba7
+1797832037.724 10766  6033  6033 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 1, mVsyncTime = 99855876, mIsMoving = false, mUpdated = true
+1797832037.724 10766  6033  6033 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+1797832037.728 10766  6033  6033 E Dravion : Permissions layout is missing
+1797832037.786 10766  6033  6218 I PowerHalMgrImpl: perfLockAcq sbeVersion = 5
+1797832037.786 10766  6033  6218 I PowerHalMgrImpl: perfLockAcq is not supported !!!
+1797832037.788 10766  6033  6218 I PowerHalMgrImpl: hdl:165397, pid:6033
+1797832037.800 10766  6033  6159 I ShizukuShell: shell rc=0 cmd=settings put secure refresh_rate_mode 0 out= err=
+1797832038.280 10766  6033  6054 D OplusScrollToTopManager: com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity,This com.android.internal.policy.DecorView{6789cff V.E...... R......D 0,0-1080,2354 alpha=1.0 viewInfo = }[TabActivity] change focus to true
+1797832038.502 10766  6033  6033 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 0, mVsyncTime = 99856654, mIsMoving = true, mUpdated = true
+1797832038.553 10766  6033  6033 I DynamicFramerate [AnimationSpeedAware]: onEventHandled: info: InputEventInfo: mX = 0, mY = 0, mAction = 1, mVsyncTime = 99856705, mIsMoving = false, mUpdated = true
+1797832038.554 10766  6033  6033 D OplusViewDragTouchViewHelper: dispatchTouchView action = 1
+1797832038.556 10766  6033  6033 E Dravion : Permissions layout is missing
+1797832038.608 10766  6033  6218 I PowerHalMgrImpl: hdl:165401, pid:6033
+1797832038.934 10766  6033  6048 I GuiUtils: VRR [FRTC] client update type: 1, rate: 20, info: false
+1797832038.942 10766  6033  6033 D VRI[TabActivity]: onFocusEvent false
+1797832039.158 10766  6033  6048 I GuiUtils: VRR [FRTC] client update type: 0, rate: 0, info: false
+1797832039.166 10766  6033  6048 D VRI[TabActivity]: dispatchAppVisibility visible:false mUpcomingWindowFocus:false
+1797832039.170 10766  6033  6033 D VRI[TabActivity]: visibilityChanged oldVisibility=true newVisibility=false
+1797832039.177 10766  6033  6033 I DynamicFramerate [AnimationInfoManager]: onWindowVisibilityChanged: viewRoot-android.view.ViewRootImpl@fba20f6 visibility changes to 8, activityName = com.naprzod.smarthertz.views.TabActivity
+1797832039.178 10766  6033  6033 D HWUI    : RenderProxy::destroy: this=0x6dcd4a8f00, mContext=0x6dcd5ef340
+1797832039.179 10766  6033  6074 D HWUI    : SkiaVulkanPipeline::setSurface: this=0x6efdca94c0, surface=NULL
+1797832039.180 10766  6033  6074 D SurfaceExtensionQD: disconnect
+1797832039.180 10766  6033  6074 D SurfaceExtensionQD: stopQuickDisplay
+1797832039.180 10766  6033  6074 D Surface : setDisconnectFlag 1
+1797832039.186 10766  6033  6033 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=0, smallestScreenWidthDp=411, isAutolayoutSwdpModified=false, residentWS=false, scenario=0, bounds=Rect(0, 0 - 1080, 2354), isFirstDraw=false, relayoutAsync=true, flags=0, newFlags=1234187104, title=com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity
+1797832039.187 10766  6033  6033 D VRI[TabActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(1080, 2354), mLastSurfaceSize:Point(1080, 2354), mWidth:1080, mHeight:2354, requestedWidth:1080, requestedHeight:2354, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:false, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2354] display=[0,0][1080,2354] parentFrame=[0,0][1080,2354]}, relayoutResult:0, relayoutAsync:true, mSyncSeqId:0
+1797832039.187 10766  6033  6033 D SurfaceExtensionQD: ~SurfaceExtensionQD
+1797832039.187 10766  6033  6033 D BLASTBufferQueue: [VRI[TabActivity]#0](f:0,a:1) destructor()
+1797832039.187 10766  6033  6033 D BufferQueueConsumer: [VRI[TabActivity]#0(BLAST Consumer)0](id:179100000000,api:0,p:-1,c:6033) disconnect
+1797832039.187 10766  6033  6033 D SurfaceExtensionQD: ~SurfaceExtensionQD
+1797832039.193 10766  6033  6033 D VRI[TabActivity]: setWindowStopped stopped:true
+1797832039.201 10766  6033  6033 D ViewRootImplExtImpl: wrapConfigInfoIntoFlags rotation=0, smallestScreenWidthDp=411, isAutolayoutSwdpModified=false, residentWS=false, scenario=0, bounds=Rect(0, 0 - 1080, 2354), isFirstDraw=false, relayoutAsync=true, flags=0, newFlags=1234187104, title=com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity
+1797832039.202 10766  6033  6033 D VRI[TabActivity]: relayoutWindow result, sizeChanged:false, surfaceControlChanged:false, transformHintChanged:false, mSurfaceSize:Point(1080, 2354), mLastSurfaceSize:Point(1080, 2354), mWidth:1080, mHeight:2354, requestedWidth:1080, requestedHeight:2354, transformHint:0, installOrientation:0, displayRotation:0, isSurfaceValid:false, attr.flag:-2122252032, tmpFrames:ClientWindowFrames{frame=[0,0][1080,2354] display=[0,0][1080,2354] parentFrame=[0,0][1080,2354]}, relayoutResult:0, relayoutAsync:true, mSyncSeqId:0
+1797832039.947 10766  6033  6054 D OplusScrollToTopManager: com.mod.smarthertz/com.naprzod.smarthertz.views.TabActivity,This com.android.internal.policy.DecorView{6789cff I.E...... R.....ID 0,0-1080,2354 alpha=1.0 viewInfo = }[TabActivity] change focus to false
+1797832039.961 10766  6033  6159 I ShizukuShell: shell rc=0 cmd=settings put system peak_refresh_rate 1 out= err=
+1797832040.070 10766  6033  6159 I ShizukuShell: shell rc=0 cmd=settings delete system user_refresh_rate out=Deleted 0 rows
+1797832040.070 10766  6033  6159 I ShizukuShell:  err=
+1797832040.180 10766  6033  6159 I ShizukuShell: shell rc=0 cmd=settings delete system min_refresh_rate out=Deleted 0 rows
+1797832040.180 10766  6033  6159 I ShizukuShell:  err=
+1797832040.298 10766  6033  6159 I ShizukuShell: shell rc=0 cmd=settings delete global oneplus_screen_refresh_rate out=Deleted 0 rows
+1797832040.298 10766  6033  6159 I ShizukuShell:  err=
+1797832040.407 10766  6033  6159 I ShizukuShell: shell rc=0 cmd=settings put secure refresh_rate_mode 0 out= err=
