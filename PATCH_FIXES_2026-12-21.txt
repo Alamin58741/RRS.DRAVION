@@ -1,0 +1,85 @@
+# Dravion v0.5.5 — Final Patch Notes (build2, 2026-12-21)
+
+This build supersedes the earlier "Fixed" APK (which had inverted null guards)
+and the original crashing 0.5.5 (VerifyError in `DravionEngine.canonical`).
+
+## Crash fix (root cause)
+- `smali/com/mod/smarthertz/ui/DravionEngine.smali` — `canonical(String)` in the
+  crashing attachment (`Dravion_v0.5.5_Appearance_Engine.zip`) ended the
+  `:cond_shizuku` branch with `return-object v0`, but `v0` had been overwritten
+  by the `equalsIgnoreCase` boolean. That is
+  `java.lang.VerifyError ... return-object returns a non-reference type Boolean`
+  at class load on Android 11+. This tree already carries the corrected
+  `return-object v1`; verified with a static register-type checker.
+- All other `canonical` paths (null meta, non-string) return a String.
+- Do **not** reuse `work/fix` / `Dravion_v0.5.5_Fixed.apk`: that tree flipped 7
+  unrelated null guards to `if-nez` and broke engine init and permission flows.
+
+## Permission / engine-flow fixes
+- `smali/com/naprzod/smarthertz/views/PermissionsActivity.smali` —
+  `onSetupClick()`: removed the unconditional `openPermission("shizuku")` +
+  early `return-void` that made `:grant` unreachable. With Shizuku authorized
+  the `pm grant com.mod.smarthertz android.permission.WRITE_SECURE_SETTINGS`
+  path now actually runs; otherwise it falls back to `openPermission("shizuku")`.
+- `smali/com/mod/smarthertz/ui/DravionEngine.smali`:
+  - `isReady("shizuku")` now requires both Shizuku authorization AND Usage
+    Access (`isShizukuAuthorized() && isUsageGranted()`), matching the UsageStats
+    poller that backs foreground detection.
+  - `openPermission("shizuku")` opens Usage Access settings and toasts
+    `dr_engine_need_usage` when Shizuku is granted but Usage Access is missing
+    (guard polarity corrected).
+- `smali/com/mod/smarthertz/usage/UsageAccess.smali` — `ensureRunning()` now
+  uses the previously-dead `prompted` field to open Usage Access settings once
+  per process when access is missing (instead of silently doing nothing).
+
+## Appearance sheet (flagship 0.5.5 feature) — 8 inverted guards fixed
+`smali/com/mod/smarthertz/ui/DravionAppearanceSheet.smali` — the bottom sheet
+previously aborted before doing any work, so the whole panel was inert:
+- `show()` null-activity guard.
+- `updateLanguageLabel()`: `languageValue` null check was inverted
+  (`if-nez` -> `if-eqz`).
+- `view()`: root-view null guard was inverted, so *every* `view(...)`/
+  `text(...)`/`bind()` lookup returned null -> blank sheet. Now `if-eqz v0`
+  skips only when the root is actually null.
+- `onClick(View)`: view null guard (`if-eqz p1`).
+- `onClick(View)`: AMOLED row reference comparison was `if-eq` (action ran for
+  every other row); now `if-ne` to actually match `amoledRow`.
+- `onCheckedChanged()`: CompoundButton null guard (`if-eqz p1`).
+- `onCheckedChanged()`: AMOLED dark-mode gate was inverted
+  (`if-eqz v0, :dark_ok`); now `if-nez v0, :dark_ok`, matching
+  `AppearanceActivity$2`.
+- `onClick(DialogInterface, int)`: `languageValues` null guard (`if-eqz v0`) and
+  lower-bound check (`if-gez p2`).
+- `handleSegment()` dispatch (`p2 == 1` grid density, `p2 == 2` animation) was
+  left as originally compiled — verified correct.
+
+## Localization
+- `res/values-ms/strings.xml` and `res/values-bn/strings.xml` — added the 30
+  missing `dr_*` strings so Bahasa Melayu and Bangla have full key parity with
+  `res/values/strings.xml` (0 missing keys).
+- All new `DravionUi.str(...)` keys resolve; every `@string/` in layouts
+  resolves.
+
+## UI
+- `res/layout/category_grid_item.xml` — reworked tile: app name moved inside
+  the rounded icon frame; all ID bindings (`image`, `name`, `rate`, `chip`)
+  preserved.
+- `AndroidManifest.xml` — declares the accessibility service, UsageStats,
+  FOREGROUND_SERVICE, POST_NOTIFICATIONS, RECEIVE_BOOT_COMPLETED, plus
+  `res/xml/foreground_detector_service.xml` and `res/layout/dravion_permissions.xml`.
+
+## Verification performed (no device available)
+- Static verifier (`smv.py`) on all touched smali: 0 register-type conflicts.
+- Null-guard polarity scanner across all Dravion classes: 0 inverted guards.
+- All `com/`-project method/field references resolve: 0 issues.
+- All layout IDs and drawable names used by Dravion code resolve: 0 missing.
+- Re-decoded the final signed APK with apktool and confirmed the corrected
+  bytecode (`if-eqz` / `if-ne` / `if-gez`) is what actually shipped.
+
+## Build / signing
+- Base tree: `work/build2` = pristine `Dravion_v0.5.5_Appearance_Engine.zip`
+  source with the fixes above applied.
+- Built with patched apktool (`apktool_q.jar` via `qemu-x86_64` aapt2),
+  aligned with `zipalign.py`, signed with `apksigner.jar` and
+  `dravion.keystore` (alias `dravion`, minSdk 30 preserved).
+- New signing key: uninstall the old app before installing (local data is lost).
